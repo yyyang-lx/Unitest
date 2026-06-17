@@ -1,0 +1,20 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Windows\System32\.npmrc
+5 silly config load:file:C:\Users\杨莲馨\.npmrc
+6 silly config load:file:D:\nodejs\node_global\etc\npmrc
+7 verbose title npm info appium-uiautomator2-driver peerDependencies dependencies
+8 verbose argv "info" "appium-uiautomator2-driver" "peerDependencies" "dependencies" "--json"
+9 verbose logfile logs-max:10 dir:D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-16T08_28_34_554Z-
+10 verbose logfile D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-16T08_28_34_554Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 http fetch GET 200 https://registry.npmmirror.com/appium-uiautomator2-driver 567ms (cache miss)
+14 verbose cwd C:\Windows\System32
+15 verbose os Windows_NT 10.0.22631
+16 verbose node v20.20.2
+17 verbose npm  v10.8.2
+18 verbose exit 0
+19 info ok

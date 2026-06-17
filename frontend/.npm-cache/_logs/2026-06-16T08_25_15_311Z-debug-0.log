@@ -1,0 +1,1837 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\杨莲馨\.npmrc
+5 silly config load:file:D:\nodejs\node_global\etc\npmrc
+6 verbose title npm install appium
+7 verbose argv "install" "--global" "appium"
+8 verbose logfile logs-max:10 dir:D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-16T08_25_15_311Z-
+9 verbose logfile D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-16T08_25_15_311Z-debug-0.log
+10 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest appium@*
+15 silly packumentCache full:https://registry.npmmirror.com/appium cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/appium 467ms (cache miss)
+17 silly packumentCache full:https://registry.npmmirror.com/appium set size:236855 disposed:false
+18 silly placeDep ROOT appium@3.5.0 OK for:  want: *
+19 silly fetch manifest @appium/base-driver@10.6.0
+20 silly packumentCache full:https://registry.npmmirror.com/@appium%2fbase-driver cache-miss
+21 silly fetch manifest @appium/base-plugin@3.3.0
+22 silly packumentCache full:https://registry.npmmirror.com/@appium%2fbase-plugin cache-miss
+23 silly fetch manifest @appium/docutils@2.4.3
+24 silly packumentCache full:https://registry.npmmirror.com/@appium%2fdocutils cache-miss
+25 silly fetch manifest @appium/logger@2.0.8
+26 silly packumentCache full:https://registry.npmmirror.com/@appium%2flogger cache-miss
+27 silly fetch manifest @appium/schema@1.2.0
+28 silly packumentCache full:https://registry.npmmirror.com/@appium%2fschema cache-miss
+29 silly fetch manifest @appium/support@7.2.3
+30 silly packumentCache full:https://registry.npmmirror.com/@appium%2fsupport cache-miss
+31 silly fetch manifest @appium/types@1.5.0
+32 silly packumentCache full:https://registry.npmmirror.com/@appium%2ftypes cache-miss
+33 silly fetch manifest @sidvind/better-ajv-errors@5.0.0
+34 silly packumentCache full:https://registry.npmmirror.com/@sidvind%2fbetter-ajv-errors cache-miss
+35 silly fetch manifest ajv@8.20.0
+36 silly packumentCache full:https://registry.npmmirror.com/ajv cache-miss
+37 silly fetch manifest ajv-formats@3.0.1
+38 silly packumentCache full:https://registry.npmmirror.com/ajv-formats cache-miss
+39 silly fetch manifest argparse@2.0.1
+40 silly packumentCache full:https://registry.npmmirror.com/argparse cache-miss
+41 silly fetch manifest asyncbox@6.3.0
+42 silly packumentCache full:https://registry.npmmirror.com/asyncbox cache-miss
+43 silly fetch manifest axios@1.16.1
+44 silly packumentCache full:https://registry.npmmirror.com/axios cache-miss
+45 silly fetch manifest lilconfig@3.1.3
+46 silly packumentCache full:https://registry.npmmirror.com/lilconfig cache-miss
+47 silly fetch manifest lodash@4.18.1
+48 silly packumentCache full:https://registry.npmmirror.com/lodash cache-miss
+49 silly fetch manifest lru-cache@11.5.0
+50 silly packumentCache full:https://registry.npmmirror.com/lru-cache cache-miss
+51 silly fetch manifest ora@5.4.1
+52 silly packumentCache full:https://registry.npmmirror.com/ora cache-miss
+53 silly fetch manifest package-changed@3.0.0
+54 silly packumentCache full:https://registry.npmmirror.com/package-changed cache-miss
+55 silly fetch manifest resolve-from@5.0.0
+56 silly packumentCache full:https://registry.npmmirror.com/resolve-from cache-miss
+57 http fetch GET 200 https://registry.npmmirror.com/@appium%2flogger 100ms (cache miss)
+58 silly packumentCache full:https://registry.npmmirror.com/@appium%2flogger set size:9190 disposed:false
+59 silly fetch manifest semver@7.8.1
+60 silly packumentCache full:https://registry.npmmirror.com/semver cache-miss
+61 http fetch GET 200 https://registry.npmmirror.com/argparse 203ms (cache miss)
+62 silly packumentCache full:https://registry.npmmirror.com/argparse set size:9450 disposed:false
+63 silly fetch manifest teen_process@4.1.3
+64 silly packumentCache full:https://registry.npmmirror.com/teen_process cache-miss
+65 http fetch GET 200 https://registry.npmmirror.com/package-changed 202ms (cache miss)
+66 silly packumentCache full:https://registry.npmmirror.com/package-changed set size:13082 disposed:false
+67 silly fetch manifest type-fest@5.6.0
+68 silly packumentCache full:https://registry.npmmirror.com/type-fest cache-miss
+69 http fetch GET 200 https://registry.npmmirror.com/@appium%2fschema 217ms (cache miss)
+70 silly packumentCache full:https://registry.npmmirror.com/@appium%2fschema set size:24032 disposed:false
+71 silly fetch manifest winston@3.19.0
+72 silly packumentCache full:https://registry.npmmirror.com/winston cache-miss
+73 http fetch GET 200 https://registry.npmmirror.com/@appium%2ftypes 285ms (cache miss)
+74 silly packumentCache full:https://registry.npmmirror.com/@appium%2ftypes set size:44840 disposed:false
+75 silly fetch manifest ws@8.21.0
+76 silly packumentCache full:https://registry.npmmirror.com/ws cache-miss
+77 http fetch GET 200 https://registry.npmmirror.com/@appium%2fbase-plugin 304ms (cache miss)
+78 silly packumentCache full:https://registry.npmmirror.com/@appium%2fbase-plugin set size:57368 disposed:false
+79 silly fetch manifest yaml@2.9.0
+80 silly packumentCache full:https://registry.npmmirror.com/yaml cache-miss
+81 http fetch GET 200 https://registry.npmmirror.com/lru-cache 318ms (cache miss)
+82 silly packumentCache full:https://registry.npmmirror.com/lru-cache set size:107144 disposed:false
+83 http fetch GET 200 https://registry.npmmirror.com/resolve-from 324ms (cache miss)
+84 silly packumentCache full:https://registry.npmmirror.com/resolve-from set size:3131 disposed:false
+85 http fetch GET 200 https://registry.npmmirror.com/lilconfig 325ms (cache miss)
+86 silly packumentCache full:https://registry.npmmirror.com/lilconfig set size:10217 disposed:false
+87 http fetch GET 200 https://registry.npmmirror.com/lodash 333ms (cache revalidated)
+88 silly packumentCache full:https://registry.npmmirror.com/lodash set size:209137 disposed:false
+89 http fetch GET 200 https://registry.npmmirror.com/@appium%2fdocutils 338ms (cache miss)
+90 silly packumentCache full:https://registry.npmmirror.com/@appium%2fdocutils set size:60267 disposed:false
+91 http fetch GET 200 https://registry.npmmirror.com/asyncbox 391ms (cache miss)
+92 silly packumentCache full:https://registry.npmmirror.com/asyncbox set size:20797 disposed:false
+93 http fetch GET 200 https://registry.npmmirror.com/ajv-formats 393ms (cache miss)
+94 silly packumentCache full:https://registry.npmmirror.com/ajv-formats set size:15007 disposed:false
+95 http fetch GET 200 https://registry.npmmirror.com/@sidvind%2fbetter-ajv-errors 395ms (cache miss)
+96 silly packumentCache full:https://registry.npmmirror.com/@sidvind%2fbetter-ajv-errors set size:17768 disposed:false
+97 http fetch GET 200 https://registry.npmmirror.com/@appium%2fsupport 599ms (cache miss)
+98 silly packumentCache full:https://registry.npmmirror.com/@appium%2fsupport set size:67851 disposed:false
+99 http fetch GET 200 https://registry.npmmirror.com/ora 601ms (cache miss)
+100 silly packumentCache full:https://registry.npmmirror.com/ora set size:26931 disposed:false
+101 http fetch GET 200 https://registry.npmmirror.com/@appium%2fbase-driver 609ms (cache miss)
+102 silly packumentCache full:https://registry.npmmirror.com/@appium%2fbase-driver set size:69941 disposed:false
+103 http fetch GET 200 https://registry.npmmirror.com/ajv 611ms (cache miss)
+104 silly packumentCache full:https://registry.npmmirror.com/ajv set size:129790 disposed:false
+105 http fetch GET 200 https://registry.npmmirror.com/ws 437ms (cache miss)
+106 silly packumentCache full:https://registry.npmmirror.com/ws set size:94945 disposed:false
+107 http fetch GET 200 https://registry.npmmirror.com/semver 630ms (cache miss)
+108 silly packumentCache full:https://registry.npmmirror.com/semver set size:47041 disposed:false
+109 http fetch GET 200 https://registry.npmmirror.com/teen_process 572ms (cache miss)
+110 silly packumentCache full:https://registry.npmmirror.com/teen_process set size:81010 disposed:false
+111 http fetch GET 200 https://registry.npmmirror.com/axios 796ms (cache updated)
+112 silly packumentCache full:https://registry.npmmirror.com/axios set size:136799 disposed:false
+113 http fetch GET 200 https://registry.npmmirror.com/type-fest 598ms (cache miss)
+114 silly packumentCache full:https://registry.npmmirror.com/type-fest set size:115445 disposed:false
+115 http fetch GET 200 https://registry.npmmirror.com/yaml 546ms (cache miss)
+116 silly packumentCache full:https://registry.npmmirror.com/yaml set size:57741 disposed:false
+117 http fetch GET 200 https://registry.npmmirror.com/winston 679ms (cache miss)
+118 silly packumentCache full:https://registry.npmmirror.com/winston set size:53323 disposed:false
+119 silly fetch manifest bufferutil@^4.0.1
+120 silly packumentCache full:https://registry.npmmirror.com/bufferutil cache-miss
+121 http fetch GET 200 https://registry.npmmirror.com/bufferutil 55ms (cache miss)
+122 silly packumentCache full:https://registry.npmmirror.com/bufferutil set size:11537 disposed:false
+123 silly fetch manifest utf-8-validate@>=5.0.2
+124 silly packumentCache full:https://registry.npmmirror.com/utf-8-validate cache-miss
+125 http fetch GET 200 https://registry.npmmirror.com/utf-8-validate 66ms (cache miss)
+126 silly packumentCache full:https://registry.npmmirror.com/utf-8-validate set size:17208 disposed:false
+127 silly placeDep node_modules/appium @appium/base-driver@10.6.0 OK for: appium@3.5.0 want: 10.6.0
+128 silly placeDep node_modules/appium @appium/base-plugin@3.3.0 OK for: appium@3.5.0 want: 3.3.0
+129 silly placeDep node_modules/appium @appium/docutils@2.4.3 OK for: appium@3.5.0 want: 2.4.3
+130 silly placeDep node_modules/appium @appium/logger@2.0.8 OK for: appium@3.5.0 want: 2.0.8
+131 silly placeDep node_modules/appium @appium/schema@1.2.0 OK for: appium@3.5.0 want: 1.2.0
+132 silly placeDep node_modules/appium @appium/support@7.2.3 OK for: appium@3.5.0 want: 7.2.3
+133 silly placeDep node_modules/appium @appium/types@1.5.0 OK for: appium@3.5.0 want: 1.5.0
+134 silly placeDep node_modules/appium @sidvind/better-ajv-errors@5.0.0 OK for: appium@3.5.0 want: 5.0.0
+135 silly placeDep node_modules/appium ajv@8.20.0 OK for: @sidvind/better-ajv-errors@5.0.0 want: ^7.0.0 || ^8.0.0
+136 silly placeDep node_modules/appium ajv-formats@3.0.1 OK for: appium@3.5.0 want: 3.0.1
+137 silly placeDep node_modules/appium argparse@2.0.1 OK for: appium@3.5.0 want: 2.0.1
+138 silly placeDep node_modules/appium asyncbox@6.3.0 OK for: appium@3.5.0 want: 6.3.0
+139 silly placeDep node_modules/appium axios@1.16.1 OK for: appium@3.5.0 want: 1.16.1
+140 silly placeDep node_modules/appium lilconfig@3.1.3 OK for: appium@3.5.0 want: 3.1.3
+141 silly placeDep node_modules/appium lodash@4.18.1 OK for: appium@3.5.0 want: 4.18.1
+142 silly placeDep node_modules/appium lru-cache@11.5.0 OK for: appium@3.5.0 want: 11.5.0
+143 silly placeDep node_modules/appium ora@5.4.1 OK for: appium@3.5.0 want: 5.4.1
+144 silly placeDep node_modules/appium package-changed@3.0.0 OK for: appium@3.5.0 want: 3.0.0
+145 silly placeDep node_modules/appium resolve-from@5.0.0 OK for: appium@3.5.0 want: 5.0.0
+146 silly placeDep node_modules/appium semver@7.8.1 OK for: appium@3.5.0 want: 7.8.1
+147 silly placeDep node_modules/appium teen_process@4.1.3 OK for: appium@3.5.0 want: 4.1.3
+148 silly placeDep node_modules/appium type-fest@5.6.0 OK for: appium@3.5.0 want: 5.6.0
+149 silly placeDep node_modules/appium winston@3.19.0 OK for: appium@3.5.0 want: 3.19.0
+150 silly placeDep node_modules/appium ws@8.21.0 OK for: appium@3.5.0 want: 8.21.0
+151 silly placeDep node_modules/appium yaml@2.9.0 OK for: appium@3.5.0 want: 2.9.0
+152 silly fetch manifest @colors/colors@1.6.0
+153 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors cache-miss
+154 silly fetch manifest async-lock@1.4.1
+155 silly packumentCache full:https://registry.npmmirror.com/async-lock cache-miss
+156 silly fetch manifest body-parser@2.2.2
+157 silly packumentCache full:https://registry.npmmirror.com/body-parser cache-miss
+158 silly fetch manifest express@5.2.1
+159 silly packumentCache full:https://registry.npmmirror.com/express cache-miss
+160 silly fetch manifest fastest-levenshtein@1.0.16
+161 silly packumentCache full:https://registry.npmmirror.com/fastest-levenshtein cache-miss
+162 silly fetch manifest http-status-codes@2.3.0
+163 silly packumentCache full:https://registry.npmmirror.com/http-status-codes cache-miss
+164 silly fetch manifest method-override@3.0.0
+165 silly packumentCache full:https://registry.npmmirror.com/method-override cache-miss
+166 silly fetch manifest morgan@1.10.1
+167 silly packumentCache full:https://registry.npmmirror.com/morgan cache-miss
+168 silly fetch manifest path-to-regexp@8.4.2
+169 silly packumentCache full:https://registry.npmmirror.com/path-to-regexp cache-miss
+170 silly fetch manifest serve-favicon@2.5.1
+171 silly packumentCache full:https://registry.npmmirror.com/serve-favicon cache-miss
+172 silly fetch manifest spdy@4.0.2
+173 silly packumentCache full:https://registry.npmmirror.com/spdy cache-miss
+174 silly fetch manifest consola@3.4.2
+175 silly packumentCache full:https://registry.npmmirror.com/consola cache-miss
+176 silly fetch manifest diff@9.0.0
+177 silly packumentCache full:https://registry.npmmirror.com/diff cache-miss
+178 silly fetch manifest package-directory@8.2.0
+179 silly packumentCache full:https://registry.npmmirror.com/package-directory cache-miss
+180 silly fetch manifest read-pkg@10.1.0
+181 silly packumentCache full:https://registry.npmmirror.com/read-pkg cache-miss
+182 silly fetch manifest yargs@18.0.0
+183 silly packumentCache full:https://registry.npmmirror.com/yargs cache-miss
+184 silly fetch manifest yargs-parser@22.0.0
+185 silly packumentCache full:https://registry.npmmirror.com/yargs-parser cache-miss
+186 silly fetch manifest console-control-strings@1.1.0
+187 silly packumentCache full:https://registry.npmmirror.com/console-control-strings cache-miss
+188 silly fetch manifest set-blocking@2.0.0
+189 silly packumentCache full:https://registry.npmmirror.com/set-blocking cache-miss
+190 http fetch GET 200 https://registry.npmmirror.com/morgan 81ms (cache miss)
+191 silly packumentCache full:https://registry.npmmirror.com/morgan set size:14450 disposed:false
+192 silly fetch manifest json-schema@0.4.0
+193 silly packumentCache full:https://registry.npmmirror.com/json-schema cache-miss
+194 http fetch GET 200 https://registry.npmmirror.com/async-lock 87ms (cache miss)
+195 silly packumentCache full:https://registry.npmmirror.com/async-lock set size:16770 disposed:false
+196 silly fetch manifest @appium/tsconfig@1.1.2
+197 silly packumentCache full:https://registry.npmmirror.com/@appium%2ftsconfig cache-miss
+198 http fetch GET 200 https://registry.npmmirror.com/fastest-levenshtein 103ms (cache miss)
+199 silly packumentCache full:https://registry.npmmirror.com/fastest-levenshtein set size:9845 disposed:false
+200 silly fetch manifest @colors/colors@1.6.0
+201 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors cache-miss
+202 http fetch GET 200 https://registry.npmmirror.com/@colors%2fcolors 110ms (cache miss)
+203 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors set size:4877 disposed:false
+204 silly fetch manifest archiver@8.0.0
+205 silly packumentCache full:https://registry.npmmirror.com/archiver cache-miss
+206 http fetch GET 200 https://registry.npmmirror.com/method-override 110ms (cache miss)
+207 silly packumentCache full:https://registry.npmmirror.com/method-override set size:10303 disposed:false
+208 silly fetch manifest base64-stream@1.0.0
+209 silly packumentCache full:https://registry.npmmirror.com/base64-stream cache-miss
+210 http fetch GET 200 https://registry.npmmirror.com/http-status-codes 112ms (cache miss)
+211 silly packumentCache full:https://registry.npmmirror.com/http-status-codes set size:16026 disposed:false
+212 silly fetch manifest bluebird@3.7.2
+213 silly packumentCache full:https://registry.npmmirror.com/bluebird cache-miss
+214 http fetch GET 200 https://registry.npmmirror.com/spdy 128ms (cache miss)
+215 silly packumentCache full:https://registry.npmmirror.com/spdy set size:49109 disposed:false
+216 silly fetch manifest bplist-creator@0.1.1
+217 silly packumentCache full:https://registry.npmmirror.com/bplist-creator cache-miss
+218 http fetch GET 200 https://registry.npmmirror.com/serve-favicon 133ms (cache miss)
+219 silly packumentCache full:https://registry.npmmirror.com/serve-favicon set size:9653 disposed:false
+220 silly fetch manifest bplist-parser@0.3.2
+221 silly packumentCache full:https://registry.npmmirror.com/bplist-parser cache-miss
+222 http fetch GET 200 https://registry.npmmirror.com/console-control-strings 147ms (cache miss)
+223 silly packumentCache full:https://registry.npmmirror.com/console-control-strings set size:2948 disposed:false
+224 silly fetch manifest form-data@4.0.5
+225 silly packumentCache full:https://registry.npmmirror.com/form-data cache-miss
+226 http fetch GET 200 https://registry.npmmirror.com/package-directory 150ms (cache miss)
+227 silly packumentCache full:https://registry.npmmirror.com/package-directory set size:4427 disposed:false
+228 silly fetch manifest get-stream@9.0.1
+229 silly packumentCache full:https://registry.npmmirror.com/get-stream cache-miss
+230 http fetch GET 200 https://registry.npmmirror.com/read-pkg 183ms (cache miss)
+231 silly packumentCache full:https://registry.npmmirror.com/read-pkg set size:9184 disposed:false
+232 silly fetch manifest glob@13.0.6
+233 silly packumentCache full:https://registry.npmmirror.com/glob cache-miss
+234 http fetch GET 200 https://registry.npmmirror.com/consola 186ms (cache miss)
+235 silly packumentCache full:https://registry.npmmirror.com/consola set size:45189 disposed:false
+236 silly fetch manifest jsftp@2.1.3
+237 silly packumentCache full:https://registry.npmmirror.com/jsftp cache-miss
+238 http fetch GET 200 https://registry.npmmirror.com/yargs-parser 233ms (cache miss)
+239 silly packumentCache full:https://registry.npmmirror.com/yargs-parser set size:34839 disposed:false
+240 silly fetch manifest klaw@4.1.0
+241 silly packumentCache full:https://registry.npmmirror.com/klaw cache-miss
+242 http fetch GET 200 https://registry.npmmirror.com/diff 237ms (cache miss)
+243 silly packumentCache full:https://registry.npmmirror.com/diff set size:39411 disposed:false
+244 silly fetch manifest lockfile@1.0.4
+245 silly packumentCache full:https://registry.npmmirror.com/lockfile cache-miss
+246 http fetch GET 200 https://registry.npmmirror.com/yargs 311ms (cache miss)
+247 silly packumentCache full:https://registry.npmmirror.com/yargs set size:96002 disposed:false
+248 silly fetch manifest log-symbols@7.0.1
+249 silly packumentCache full:https://registry.npmmirror.com/log-symbols cache-miss
+250 http fetch GET 200 https://registry.npmmirror.com/set-blocking 315ms (cache miss)
+251 silly packumentCache full:https://registry.npmmirror.com/set-blocking set size:2111 disposed:false
+252 silly fetch manifest ncp@2.0.0
+253 silly packumentCache full:https://registry.npmmirror.com/ncp cache-miss
+254 http fetch GET 200 https://registry.npmmirror.com/path-to-regexp 362ms (cache revalidated)
+255 silly packumentCache full:https://registry.npmmirror.com/path-to-regexp set size:148991 disposed:false
+256 silly fetch manifest plist@4.0.0
+257 silly packumentCache full:https://registry.npmmirror.com/plist cache-miss
+258 http fetch GET 200 https://registry.npmmirror.com/express 369ms (cache revalidated)
+259 silly packumentCache full:https://registry.npmmirror.com/express set size:742224 disposed:false
+260 silly fetch manifest pluralize@8.0.0
+261 silly packumentCache full:https://registry.npmmirror.com/pluralize cache-miss
+262 http fetch GET 200 https://registry.npmmirror.com/@appium%2ftsconfig 298ms (cache miss)
+263 silly packumentCache full:https://registry.npmmirror.com/@appium%2ftsconfig set size:8928 disposed:false
+264 silly fetch manifest sanitize-filename@1.6.4
+265 silly packumentCache full:https://registry.npmmirror.com/sanitize-filename cache-miss
+266 http fetch GET 200 https://registry.npmmirror.com/@colors%2fcolors 284ms (cache miss)
+267 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors set size:4877 disposed:false
+268 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors dispose
+269 silly fetch manifest shell-quote@1.8.4
+270 silly packumentCache full:https://registry.npmmirror.com/shell-quote cache-miss
+271 http fetch GET 200 https://registry.npmmirror.com/body-parser 390ms (cache updated)
+272 silly packumentCache full:https://registry.npmmirror.com/body-parser set size:38182 disposed:false
+273 silly fetch manifest supports-color@10.2.2
+274 silly packumentCache full:https://registry.npmmirror.com/supports-color cache-miss
+275 http fetch GET 200 https://registry.npmmirror.com/json-schema 308ms (cache miss)
+276 silly packumentCache full:https://registry.npmmirror.com/json-schema set size:2896 disposed:false
+277 silly fetch manifest uuid@14.0.0
+278 silly packumentCache full:https://registry.npmmirror.com/uuid cache-miss
+279 http fetch GET 200 https://registry.npmmirror.com/archiver 285ms (cache miss)
+280 silly packumentCache full:https://registry.npmmirror.com/archiver set size:26223 disposed:false
+281 silly fetch manifest which@6.0.1
+282 silly packumentCache full:https://registry.npmmirror.com/which cache-miss
+283 http fetch GET 200 https://registry.npmmirror.com/base64-stream 298ms (cache miss)
+284 silly packumentCache full:https://registry.npmmirror.com/base64-stream set size:3481 disposed:false
+285 silly fetch manifest yauzl@3.3.1
+286 silly packumentCache full:https://registry.npmmirror.com/yauzl cache-miss
+287 http fetch GET 200 https://registry.npmmirror.com/bluebird 333ms (cache miss)
+288 silly packumentCache full:https://registry.npmmirror.com/bluebird set size:57345 disposed:false
+289 silly fetch manifest sharp@0.34.5
+290 silly packumentCache full:https://registry.npmmirror.com/sharp cache-miss
+291 http fetch GET 200 https://registry.npmmirror.com/bplist-parser 320ms (cache miss)
+292 silly packumentCache full:https://registry.npmmirror.com/bplist-parser set size:5499 disposed:false
+293 silly fetch manifest kleur@^4.1.0
+294 silly packumentCache full:https://registry.npmmirror.com/kleur cache-miss
+295 http fetch GET 200 https://registry.npmmirror.com/bplist-creator 326ms (cache miss)
+296 silly packumentCache full:https://registry.npmmirror.com/bplist-creator set size:5119 disposed:false
+297 silly fetch manifest fast-deep-equal@^3.1.3
+298 silly packumentCache full:https://registry.npmmirror.com/fast-deep-equal cache-miss
+299 http fetch GET 200 https://registry.npmmirror.com/get-stream 306ms (cache miss)
+300 silly packumentCache full:https://registry.npmmirror.com/get-stream set size:11935 disposed:false
+301 silly fetch manifest fast-uri@^3.0.1
+302 silly packumentCache full:https://registry.npmmirror.com/fast-uri cache-miss
+303 http fetch GET 200 https://registry.npmmirror.com/form-data 310ms (cache updated)
+304 silly packumentCache full:https://registry.npmmirror.com/form-data set size:27205 disposed:false
+305 silly fetch manifest json-schema-traverse@^1.0.0
+306 silly packumentCache full:https://registry.npmmirror.com/json-schema-traverse cache-miss
+307 http fetch GET 200 https://registry.npmmirror.com/lockfile 260ms (cache miss)
+308 silly packumentCache full:https://registry.npmmirror.com/lockfile set size:6336 disposed:false
+309 silly fetch manifest require-from-string@^2.0.2
+310 silly packumentCache full:https://registry.npmmirror.com/require-from-string cache-miss
+311 http fetch GET 200 https://registry.npmmirror.com/glob 317ms (cache miss)
+312 silly packumentCache full:https://registry.npmmirror.com/glob set size:86969 disposed:false
+313 silly fetch manifest p-limit@^7.2.0
+314 silly packumentCache full:https://registry.npmmirror.com/p-limit cache-miss
+315 http fetch GET 200 https://registry.npmmirror.com/ncp 188ms (cache miss)
+316 silly packumentCache full:https://registry.npmmirror.com/ncp set size:7104 disposed:false
+317 silly fetch manifest follow-redirects@^1.16.0
+318 silly packumentCache full:https://registry.npmmirror.com/follow-redirects cache-miss
+319 http fetch GET 200 https://registry.npmmirror.com/klaw 271ms (cache miss)
+320 silly packumentCache full:https://registry.npmmirror.com/klaw set size:9236 disposed:false
+321 silly fetch manifest form-data@^4.0.5
+322 silly packumentCache full:https://registry.npmmirror.com/form-data cache-hit
+323 silly fetch manifest https-proxy-agent@^5.0.1
+324 silly packumentCache full:https://registry.npmmirror.com/https-proxy-agent cache-miss
+325 http fetch GET 200 https://registry.npmmirror.com/jsftp 319ms (cache miss)
+326 silly packumentCache full:https://registry.npmmirror.com/jsftp set size:23274 disposed:false
+327 silly fetch manifest proxy-from-env@^2.1.0
+328 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env cache-miss
+329 http fetch GET 200 https://registry.npmmirror.com/plist 150ms (cache miss)
+330 silly packumentCache full:https://registry.npmmirror.com/plist set size:13846 disposed:false
+331 silly fetch manifest bl@^4.1.0
+332 silly packumentCache full:https://registry.npmmirror.com/bl cache-miss
+333 http fetch GET 200 https://registry.npmmirror.com/pluralize 141ms (cache miss)
+334 silly packumentCache full:https://registry.npmmirror.com/pluralize set size:10387 disposed:false
+335 silly fetch manifest chalk@^4.1.0
+336 silly packumentCache full:https://registry.npmmirror.com/chalk cache-miss
+337 http fetch GET 200 https://registry.npmmirror.com/log-symbols 196ms (cache miss)
+338 silly packumentCache full:https://registry.npmmirror.com/log-symbols set size:6736 disposed:false
+339 silly fetch manifest cli-cursor@^3.1.0
+340 silly packumentCache full:https://registry.npmmirror.com/cli-cursor cache-miss
+341 http fetch GET 200 https://registry.npmmirror.com/sanitize-filename 141ms (cache miss)
+342 silly packumentCache full:https://registry.npmmirror.com/sanitize-filename set size:8473 disposed:false
+343 silly fetch manifest cli-spinners@^2.5.0
+344 silly packumentCache full:https://registry.npmmirror.com/cli-spinners cache-miss
+345 http fetch GET 200 https://registry.npmmirror.com/shell-quote 147ms (cache miss)
+346 silly packumentCache full:https://registry.npmmirror.com/shell-quote set size:13832 disposed:false
+347 silly fetch manifest is-interactive@^1.0.0
+348 silly packumentCache full:https://registry.npmmirror.com/is-interactive cache-miss
+349 http fetch GET 200 https://registry.npmmirror.com/supports-color 166ms (cache miss)
+350 silly packumentCache full:https://registry.npmmirror.com/supports-color set size:23036 disposed:false
+351 silly fetch manifest is-unicode-supported@^0.1.0
+352 silly packumentCache full:https://registry.npmmirror.com/is-unicode-supported cache-miss
+353 http fetch GET 200 https://registry.npmmirror.com/which 162ms (cache miss)
+354 silly packumentCache full:https://registry.npmmirror.com/which set size:14752 disposed:false
+355 silly fetch manifest log-symbols@^4.1.0
+356 silly packumentCache full:https://registry.npmmirror.com/log-symbols cache-hit
+357 silly fetch manifest strip-ansi@^6.0.0
+358 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-miss
+359 http fetch GET 200 https://registry.npmmirror.com/yauzl 157ms (cache miss)
+360 silly packumentCache full:https://registry.npmmirror.com/yauzl set size:32191 disposed:false
+361 silly fetch manifest wcwidth@^1.0.1
+362 silly packumentCache full:https://registry.npmmirror.com/wcwidth cache-miss
+363 http fetch GET 200 https://registry.npmmirror.com/uuid 177ms (cache miss)
+364 silly packumentCache full:https://registry.npmmirror.com/uuid set size:37094 disposed:false
+365 silly fetch manifest commander@^6.2.0
+366 silly packumentCache full:https://registry.npmmirror.com/commander cache-miss
+367 http fetch GET 200 https://registry.npmmirror.com/sharp 161ms (cache miss)
+368 silly packumentCache full:https://registry.npmmirror.com/sharp set size:129727 disposed:false
+369 silly fetch manifest shell-quote@^1.8.1
+370 silly packumentCache full:https://registry.npmmirror.com/shell-quote cache-hit
+371 silly fetch manifest tagged-tag@^1.0.0
+372 silly packumentCache full:https://registry.npmmirror.com/tagged-tag cache-miss
+373 http fetch GET 200 https://registry.npmmirror.com/kleur 177ms (cache miss)
+374 silly packumentCache full:https://registry.npmmirror.com/kleur set size:10711 disposed:false
+375 silly fetch manifest @dabh/diagnostics@^2.0.8
+376 silly packumentCache full:https://registry.npmmirror.com/@dabh%2fdiagnostics cache-miss
+377 http fetch GET 200 https://registry.npmmirror.com/fast-deep-equal 175ms (cache miss)
+378 silly packumentCache full:https://registry.npmmirror.com/fast-deep-equal set size:6487 disposed:false
+379 silly fetch manifest @colors/colors@^1.6.0
+380 silly packumentCache full:https://registry.npmmirror.com/@colors%2fcolors cache-hit
+381 silly fetch manifest async@^3.2.3
+382 silly packumentCache full:https://registry.npmmirror.com/async cache-miss
+383 http fetch GET 200 https://registry.npmmirror.com/json-schema-traverse 174ms (cache miss)
+384 silly packumentCache full:https://registry.npmmirror.com/json-schema-traverse set size:4662 disposed:false
+385 silly fetch manifest is-stream@^2.0.0
+386 silly packumentCache full:https://registry.npmmirror.com/is-stream cache-miss
+387 http fetch GET 200 https://registry.npmmirror.com/require-from-string 152ms (cache miss)
+388 silly packumentCache full:https://registry.npmmirror.com/require-from-string set size:3441 disposed:false
+389 silly fetch manifest logform@^2.7.0
+390 silly packumentCache full:https://registry.npmmirror.com/logform cache-miss
+391 http fetch GET 200 https://registry.npmmirror.com/fast-uri 196ms (cache miss)
+392 silly packumentCache full:https://registry.npmmirror.com/fast-uri set size:17576 disposed:false
+393 silly fetch manifest one-time@^1.0.0
+394 silly packumentCache full:https://registry.npmmirror.com/one-time cache-miss
+395 http fetch GET 200 https://registry.npmmirror.com/cli-cursor 141ms (cache miss)
+396 silly packumentCache full:https://registry.npmmirror.com/cli-cursor set size:3946 disposed:false
+397 silly fetch manifest readable-stream@^3.4.0
+398 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-miss
+399 http fetch GET 200 https://registry.npmmirror.com/bl 145ms (cache miss)
+400 silly packumentCache full:https://registry.npmmirror.com/bl set size:34325 disposed:false
+401 silly fetch manifest safe-stable-stringify@^2.3.1
+402 silly packumentCache full:https://registry.npmmirror.com/safe-stable-stringify cache-miss
+403 http fetch GET 200 https://registry.npmmirror.com/proxy-from-env 154ms (cache revalidated)
+404 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env set size:20696 disposed:false
+405 silly fetch manifest stack-trace@0.0.x
+406 silly packumentCache full:https://registry.npmmirror.com/stack-trace cache-miss
+407 http fetch GET 200 https://registry.npmmirror.com/follow-redirects 158ms (cache revalidated)
+408 silly packumentCache full:https://registry.npmmirror.com/follow-redirects set size:155007 disposed:false
+409 silly fetch manifest triple-beam@^1.3.0
+410 silly packumentCache full:https://registry.npmmirror.com/triple-beam cache-miss
+411 http fetch GET 200 https://registry.npmmirror.com/chalk 158ms (cache miss)
+412 silly packumentCache full:https://registry.npmmirror.com/chalk set size:24910 disposed:false
+413 silly fetch manifest winston-transport@^4.9.0
+414 silly packumentCache full:https://registry.npmmirror.com/winston-transport cache-miss
+415 http fetch GET 200 https://registry.npmmirror.com/p-limit 169ms (cache miss)
+416 silly packumentCache full:https://registry.npmmirror.com/p-limit set size:10936 disposed:false
+417 http fetch GET 200 https://registry.npmmirror.com/https-proxy-agent 169ms (cache updated)
+418 silly packumentCache full:https://registry.npmmirror.com/https-proxy-agent set size:16374 disposed:false
+419 http fetch GET 200 https://registry.npmmirror.com/cli-spinners 157ms (cache miss)
+420 silly packumentCache full:https://registry.npmmirror.com/cli-spinners set size:12769 disposed:false
+421 http fetch GET 200 https://registry.npmmirror.com/is-interactive 150ms (cache miss)
+422 silly packumentCache full:https://registry.npmmirror.com/is-interactive set size:2696 disposed:false
+423 http fetch GET 200 https://registry.npmmirror.com/is-unicode-supported 130ms (cache miss)
+424 silly packumentCache full:https://registry.npmmirror.com/is-unicode-supported set size:4953 disposed:false
+425 http fetch GET 200 https://registry.npmmirror.com/strip-ansi 143ms (cache miss)
+426 silly packumentCache full:https://registry.npmmirror.com/strip-ansi set size:8259 disposed:false
+427 http fetch GET 200 https://registry.npmmirror.com/tagged-tag 88ms (cache miss)
+428 silly packumentCache full:https://registry.npmmirror.com/tagged-tag set size:1866 disposed:false
+429 http fetch GET 200 https://registry.npmmirror.com/commander 141ms (cache miss)
+430 silly packumentCache full:https://registry.npmmirror.com/commander set size:62667 disposed:false
+431 http fetch GET 200 https://registry.npmmirror.com/async 88ms (cache miss)
+432 silly packumentCache full:https://registry.npmmirror.com/async set size:31170 disposed:false
+433 http fetch GET 200 https://registry.npmmirror.com/wcwidth 161ms (cache miss)
+434 silly packumentCache full:https://registry.npmmirror.com/wcwidth set size:2048 disposed:false
+435 http fetch GET 200 https://registry.npmmirror.com/is-stream 89ms (cache miss)
+436 silly packumentCache full:https://registry.npmmirror.com/is-stream set size:4048 disposed:false
+437 http fetch GET 200 https://registry.npmmirror.com/safe-stable-stringify 75ms (cache miss)
+438 silly packumentCache full:https://registry.npmmirror.com/safe-stable-stringify set size:12176 disposed:false
+439 http fetch GET 200 https://registry.npmmirror.com/readable-stream 80ms (cache miss)
+440 silly packumentCache full:https://registry.npmmirror.com/readable-stream set size:40678 disposed:false
+441 http fetch GET 200 https://registry.npmmirror.com/@dabh%2fdiagnostics 109ms (cache miss)
+442 silly packumentCache full:https://registry.npmmirror.com/@dabh%2fdiagnostics set size:10032 disposed:false
+443 http fetch GET 200 https://registry.npmmirror.com/stack-trace 75ms (cache miss)
+444 silly packumentCache full:https://registry.npmmirror.com/stack-trace set size:7117 disposed:false
+445 http fetch GET 200 https://registry.npmmirror.com/one-time 87ms (cache miss)
+446 silly packumentCache full:https://registry.npmmirror.com/one-time set size:3599 disposed:false
+447 http fetch GET 200 https://registry.npmmirror.com/logform 96ms (cache miss)
+448 silly packumentCache full:https://registry.npmmirror.com/logform set size:22087 disposed:false
+449 http fetch GET 200 https://registry.npmmirror.com/triple-beam 124ms (cache miss)
+450 silly packumentCache full:https://registry.npmmirror.com/triple-beam set size:3448 disposed:false
+451 http fetch GET 200 https://registry.npmmirror.com/winston-transport 121ms (cache miss)
+452 silly packumentCache full:https://registry.npmmirror.com/winston-transport set size:11722 disposed:false
+453 silly placeDep node_modules/appium @colors/colors@1.6.0 OK for: @appium/base-driver@10.6.0 want: 1.6.0
+454 silly placeDep node_modules/appium async-lock@1.4.1 OK for: @appium/base-driver@10.6.0 want: 1.4.1
+455 silly placeDep node_modules/appium body-parser@2.2.2 OK for: @appium/base-driver@10.6.0 want: 2.2.2
+456 silly placeDep node_modules/appium express@5.2.1 OK for: @appium/base-driver@10.6.0 want: 5.2.1
+457 silly placeDep node_modules/appium fastest-levenshtein@1.0.16 OK for: @appium/base-driver@10.6.0 want: 1.0.16
+458 silly placeDep node_modules/appium http-status-codes@2.3.0 OK for: @appium/base-driver@10.6.0 want: 2.3.0
+459 silly placeDep node_modules/appium method-override@3.0.0 OK for: @appium/base-driver@10.6.0 want: 3.0.0
+460 silly placeDep node_modules/appium morgan@1.10.1 OK for: @appium/base-driver@10.6.0 want: 1.10.1
+461 silly placeDep node_modules/appium path-to-regexp@8.4.2 OK for: @appium/base-driver@10.6.0 want: 8.4.2
+462 silly placeDep node_modules/appium serve-favicon@2.5.1 OK for: @appium/base-driver@10.6.0 want: 2.5.1
+463 silly placeDep node_modules/appium spdy@4.0.2 OK for: @appium/base-driver@10.6.0 want: 4.0.2
+464 silly fetch manifest bytes@^3.1.2
+465 silly packumentCache full:https://registry.npmmirror.com/bytes cache-miss
+466 silly fetch manifest content-type@^1.0.5
+467 silly packumentCache full:https://registry.npmmirror.com/content-type cache-miss
+468 silly fetch manifest debug@^4.4.3
+469 silly packumentCache full:https://registry.npmmirror.com/debug cache-miss
+470 silly fetch manifest http-errors@^2.0.0
+471 silly packumentCache full:https://registry.npmmirror.com/http-errors cache-miss
+472 silly fetch manifest iconv-lite@^0.7.0
+473 silly packumentCache full:https://registry.npmmirror.com/iconv-lite cache-miss
+474 silly fetch manifest on-finished@^2.4.1
+475 silly packumentCache full:https://registry.npmmirror.com/on-finished cache-miss
+476 silly fetch manifest qs@^6.14.1
+477 silly packumentCache full:https://registry.npmmirror.com/qs cache-miss
+478 silly fetch manifest raw-body@^3.0.1
+479 silly packumentCache full:https://registry.npmmirror.com/raw-body cache-miss
+480 silly fetch manifest type-is@^2.0.1
+481 silly packumentCache full:https://registry.npmmirror.com/type-is cache-miss
+482 silly fetch manifest accepts@^2.0.0
+483 silly packumentCache full:https://registry.npmmirror.com/accepts cache-miss
+484 silly fetch manifest content-disposition@^1.0.0
+485 silly packumentCache full:https://registry.npmmirror.com/content-disposition cache-miss
+486 silly fetch manifest content-type@^1.0.5
+487 silly packumentCache full:https://registry.npmmirror.com/content-type cache-miss
+488 silly fetch manifest cookie@^0.7.1
+489 silly packumentCache full:https://registry.npmmirror.com/cookie cache-miss
+490 silly fetch manifest cookie-signature@^1.2.1
+491 silly packumentCache full:https://registry.npmmirror.com/cookie-signature cache-miss
+492 silly fetch manifest debug@^4.4.0
+493 silly packumentCache full:https://registry.npmmirror.com/debug cache-miss
+494 silly fetch manifest depd@^2.0.0
+495 silly packumentCache full:https://registry.npmmirror.com/depd cache-miss
+496 silly fetch manifest encodeurl@^2.0.0
+497 silly packumentCache full:https://registry.npmmirror.com/encodeurl cache-miss
+498 silly fetch manifest escape-html@^1.0.3
+499 silly packumentCache full:https://registry.npmmirror.com/escape-html cache-miss
+500 silly fetch manifest etag@^1.8.1
+501 silly packumentCache full:https://registry.npmmirror.com/etag cache-miss
+502 http fetch GET 200 https://registry.npmmirror.com/content-type 49ms (cache revalidated)
+503 silly packumentCache full:https://registry.npmmirror.com/content-type set size:18976 disposed:false
+504 silly fetch manifest finalhandler@^2.1.0
+505 silly packumentCache full:https://registry.npmmirror.com/finalhandler cache-miss
+506 http fetch GET 200 https://registry.npmmirror.com/bytes 63ms (cache revalidated)
+507 silly packumentCache full:https://registry.npmmirror.com/bytes set size:35406 disposed:false
+508 silly fetch manifest fresh@^2.0.0
+509 silly packumentCache full:https://registry.npmmirror.com/fresh cache-miss
+510 http fetch GET 200 https://registry.npmmirror.com/qs 65ms (cache revalidated)
+511 silly packumentCache full:https://registry.npmmirror.com/qs set size:340072 disposed:false
+512 silly fetch manifest http-errors@^2.0.0
+513 silly packumentCache full:https://registry.npmmirror.com/http-errors cache-miss
+514 http fetch GET 200 https://registry.npmmirror.com/http-errors 82ms (cache revalidated)
+515 silly packumentCache full:https://registry.npmmirror.com/http-errors set size:63682 disposed:false
+516 silly fetch manifest merge-descriptors@^2.0.0
+517 silly packumentCache full:https://registry.npmmirror.com/merge-descriptors cache-miss
+518 http fetch GET 200 https://registry.npmmirror.com/debug 85ms (cache revalidated)
+519 silly packumentCache full:https://registry.npmmirror.com/debug set size:163683 disposed:false
+520 silly fetch manifest mime-types@^3.0.0
+521 silly packumentCache full:https://registry.npmmirror.com/mime-types cache-miss
+522 http fetch GET 200 https://registry.npmmirror.com/debug 82ms (cache revalidated)
+523 silly packumentCache full:https://registry.npmmirror.com/debug set size:163683 disposed:false
+524 silly packumentCache full:https://registry.npmmirror.com/debug dispose
+525 silly fetch manifest on-finished@^2.4.1
+526 silly packumentCache full:https://registry.npmmirror.com/on-finished cache-miss
+527 http fetch GET 200 https://registry.npmmirror.com/escape-html 83ms (cache revalidated)
+528 silly packumentCache full:https://registry.npmmirror.com/escape-html set size:6718 disposed:false
+529 silly fetch manifest once@^1.4.0
+530 silly packumentCache full:https://registry.npmmirror.com/once cache-miss
+531 http fetch GET 200 https://registry.npmmirror.com/raw-body 89ms (cache revalidated)
+532 silly packumentCache full:https://registry.npmmirror.com/raw-body set size:114872 disposed:false
+533 silly fetch manifest parseurl@^1.3.3
+534 silly packumentCache full:https://registry.npmmirror.com/parseurl cache-miss
+535 http fetch GET 200 https://registry.npmmirror.com/on-finished 91ms (cache revalidated)
+536 silly packumentCache full:https://registry.npmmirror.com/on-finished set size:22555 disposed:false
+537 silly fetch manifest proxy-addr@^2.0.7
+538 silly packumentCache full:https://registry.npmmirror.com/proxy-addr cache-miss
+539 http fetch GET 200 https://registry.npmmirror.com/content-type 94ms (cache revalidated)
+540 silly packumentCache full:https://registry.npmmirror.com/content-type set size:18976 disposed:false
+541 silly packumentCache full:https://registry.npmmirror.com/content-type dispose
+542 silly fetch manifest qs@^6.14.0
+543 silly packumentCache full:https://registry.npmmirror.com/qs cache-hit
+544 silly fetch manifest range-parser@^1.2.1
+545 silly packumentCache full:https://registry.npmmirror.com/range-parser cache-miss
+546 http fetch GET 200 https://registry.npmmirror.com/cookie-signature 90ms (cache revalidated)
+547 silly packumentCache full:https://registry.npmmirror.com/cookie-signature set size:21529 disposed:false
+548 silly fetch manifest router@^2.2.0
+549 silly packumentCache full:https://registry.npmmirror.com/router cache-miss
+550 http fetch GET 200 https://registry.npmmirror.com/iconv-lite 97ms (cache revalidated)
+551 silly packumentCache full:https://registry.npmmirror.com/iconv-lite set size:116167 disposed:false
+552 silly fetch manifest send@^1.1.0
+553 silly packumentCache full:https://registry.npmmirror.com/send cache-miss
+554 http fetch GET 200 https://registry.npmmirror.com/accepts 97ms (cache revalidated)
+555 silly packumentCache full:https://registry.npmmirror.com/accepts set size:78795 disposed:false
+556 silly fetch manifest serve-static@^2.2.0
+557 silly packumentCache full:https://registry.npmmirror.com/serve-static cache-miss
+558 http fetch GET 200 https://registry.npmmirror.com/content-disposition 97ms (cache revalidated)
+559 silly packumentCache full:https://registry.npmmirror.com/content-disposition set size:42285 disposed:false
+560 silly fetch manifest statuses@^2.0.1
+561 silly packumentCache full:https://registry.npmmirror.com/statuses cache-miss
+562 http fetch GET 200 https://registry.npmmirror.com/type-is 99ms (cache revalidated)
+563 silly packumentCache full:https://registry.npmmirror.com/type-is set size:86375 disposed:false
+564 silly fetch manifest vary@^1.1.2
+565 silly packumentCache full:https://registry.npmmirror.com/vary cache-miss
+566 http fetch GET 200 https://registry.npmmirror.com/on-finished 28ms (cache hit)
+567 silly packumentCache full:https://registry.npmmirror.com/on-finished set size:22555 disposed:false
+568 silly packumentCache full:https://registry.npmmirror.com/on-finished dispose
+569 silly fetch manifest debug@3.1.0
+570 silly packumentCache full:https://registry.npmmirror.com/debug cache-hit
+571 silly fetch manifest methods@~1.1.2
+572 silly packumentCache full:https://registry.npmmirror.com/methods cache-miss
+573 http fetch GET 200 https://registry.npmmirror.com/cookie 117ms (cache revalidated)
+574 silly packumentCache full:https://registry.npmmirror.com/cookie set size:70864 disposed:false
+575 silly fetch manifest parseurl@~1.3.2
+576 silly packumentCache full:https://registry.npmmirror.com/parseurl cache-miss
+577 http fetch GET 200 https://registry.npmmirror.com/etag 116ms (cache revalidated)
+578 silly packumentCache full:https://registry.npmmirror.com/etag set size:28095 disposed:false
+579 silly fetch manifest vary@~1.1.2
+580 silly packumentCache full:https://registry.npmmirror.com/vary cache-miss
+581 http fetch GET 200 https://registry.npmmirror.com/depd 118ms (cache revalidated)
+582 silly packumentCache full:https://registry.npmmirror.com/depd set size:38696 disposed:false
+583 silly fetch manifest basic-auth@~2.0.1
+584 silly packumentCache full:https://registry.npmmirror.com/basic-auth cache-miss
+585 http fetch GET 200 https://registry.npmmirror.com/encodeurl 119ms (cache revalidated)
+586 silly packumentCache full:https://registry.npmmirror.com/encodeurl set size:12335 disposed:false
+587 silly fetch manifest debug@2.6.9
+588 silly packumentCache full:https://registry.npmmirror.com/debug cache-hit
+589 silly fetch manifest depd@~2.0.0
+590 silly packumentCache full:https://registry.npmmirror.com/depd cache-hit
+591 silly fetch manifest on-finished@~2.3.0
+592 silly packumentCache full:https://registry.npmmirror.com/on-finished cache-hit
+593 silly fetch manifest on-headers@~1.1.0
+594 silly packumentCache full:https://registry.npmmirror.com/on-headers cache-miss
+595 http fetch GET 200 https://registry.npmmirror.com/finalhandler 72ms (cache revalidated)
+596 silly packumentCache full:https://registry.npmmirror.com/finalhandler set size:78583 disposed:false
+597 silly fetch manifest etag@~1.8.1
+598 silly packumentCache full:https://registry.npmmirror.com/etag cache-hit
+599 silly fetch manifest fresh@~0.5.2
+600 silly packumentCache full:https://registry.npmmirror.com/fresh cache-miss
+601 http fetch GET 200 https://registry.npmmirror.com/http-errors 157ms (cache revalidated)
+602 silly packumentCache full:https://registry.npmmirror.com/http-errors set size:63682 disposed:false
+603 silly packumentCache full:https://registry.npmmirror.com/http-errors dispose
+604 silly fetch manifest ms@~2.1.3
+605 silly packumentCache full:https://registry.npmmirror.com/ms cache-miss
+606 http fetch GET 200 https://registry.npmmirror.com/once 138ms (cache revalidated)
+607 silly packumentCache full:https://registry.npmmirror.com/once set size:11112 disposed:false
+608 silly fetch manifest parseurl@~1.3.2
+609 silly packumentCache full:https://registry.npmmirror.com/parseurl cache-miss
+610 http fetch GET 200 https://registry.npmmirror.com/merge-descriptors 145ms (cache revalidated)
+611 silly packumentCache full:https://registry.npmmirror.com/merge-descriptors set size:14723 disposed:false
+612 silly fetch manifest safe-buffer@~5.2.1
+613 silly packumentCache full:https://registry.npmmirror.com/safe-buffer cache-miss
+614 http fetch GET 200 https://registry.npmmirror.com/vary 128ms (cache revalidated)
+615 silly packumentCache full:https://registry.npmmirror.com/vary set size:15823 disposed:false
+616 silly fetch manifest debug@^4.1.0
+617 silly packumentCache full:https://registry.npmmirror.com/debug cache-hit
+618 silly fetch manifest handle-thing@^2.0.0
+619 silly packumentCache full:https://registry.npmmirror.com/handle-thing cache-miss
+620 http fetch GET 200 https://registry.npmmirror.com/range-parser 135ms (cache revalidated)
+621 silly packumentCache full:https://registry.npmmirror.com/range-parser set size:21098 disposed:false
+622 silly fetch manifest http-deceiver@^1.2.7
+623 silly packumentCache full:https://registry.npmmirror.com/http-deceiver cache-miss
+624 http fetch GET 200 https://registry.npmmirror.com/fresh 168ms (cache revalidated)
+625 silly packumentCache full:https://registry.npmmirror.com/fresh set size:28920 disposed:false
+626 silly fetch manifest select-hose@^2.0.0
+627 silly packumentCache full:https://registry.npmmirror.com/select-hose cache-miss
+628 http fetch GET 200 https://registry.npmmirror.com/proxy-addr 140ms (cache revalidated)
+629 silly packumentCache full:https://registry.npmmirror.com/proxy-addr set size:57258 disposed:false
+630 silly fetch manifest spdy-transport@^3.0.0
+631 silly packumentCache full:https://registry.npmmirror.com/spdy-transport cache-miss
+632 http fetch GET 200 https://registry.npmmirror.com/parseurl 143ms (cache revalidated)
+633 silly packumentCache full:https://registry.npmmirror.com/parseurl set size:22728 disposed:false
+634 http fetch GET 200 https://registry.npmmirror.com/send 138ms (cache revalidated)
+635 silly packumentCache full:https://registry.npmmirror.com/send set size:150929 disposed:false
+636 http fetch GET 200 https://registry.npmmirror.com/statuses 136ms (cache revalidated)
+637 silly packumentCache full:https://registry.npmmirror.com/statuses set size:34728 disposed:false
+638 http fetch GET 200 https://registry.npmmirror.com/router 141ms (cache revalidated)
+639 silly packumentCache full:https://registry.npmmirror.com/router set size:110153 disposed:false
+640 http fetch GET 200 https://registry.npmmirror.com/serve-static 139ms (cache revalidated)
+641 silly packumentCache full:https://registry.npmmirror.com/serve-static set size:147270 disposed:false
+642 http fetch GET 200 https://registry.npmmirror.com/basic-auth 117ms (cache miss)
+643 silly packumentCache full:https://registry.npmmirror.com/basic-auth set size:5201 disposed:false
+644 http fetch GET 200 https://registry.npmmirror.com/methods 126ms (cache miss)
+645 silly packumentCache full:https://registry.npmmirror.com/methods set size:3334 disposed:false
+646 http fetch GET 200 https://registry.npmmirror.com/mime-types 157ms (cache updated)
+647 silly packumentCache full:https://registry.npmmirror.com/mime-types set size:21367 disposed:false
+648 http fetch GET 200 https://registry.npmmirror.com/parseurl 19ms (cache hit)
+649 silly packumentCache full:https://registry.npmmirror.com/parseurl set size:22728 disposed:false
+650 silly packumentCache full:https://registry.npmmirror.com/parseurl dispose
+651 http fetch GET 200 https://registry.npmmirror.com/vary 165ms (cache revalidated)
+652 silly packumentCache full:https://registry.npmmirror.com/vary set size:15823 disposed:false
+653 silly packumentCache full:https://registry.npmmirror.com/vary dispose
+654 http fetch GET 200 https://registry.npmmirror.com/parseurl 169ms (cache revalidated)
+655 silly packumentCache full:https://registry.npmmirror.com/parseurl set size:22728 disposed:true
+656 silly packumentCache full:https://registry.npmmirror.com/parseurl dispose
+657 http fetch GET 200 https://registry.npmmirror.com/ms 65ms (cache revalidated)
+658 silly packumentCache full:https://registry.npmmirror.com/ms set size:126047 disposed:false
+659 http fetch GET 200 https://registry.npmmirror.com/fresh 165ms (cache revalidated)
+660 silly packumentCache full:https://registry.npmmirror.com/fresh set size:28920 disposed:false
+661 silly packumentCache full:https://registry.npmmirror.com/fresh dispose
+662 http fetch GET 200 https://registry.npmmirror.com/safe-buffer 66ms (cache miss)
+663 silly packumentCache full:https://registry.npmmirror.com/safe-buffer set size:11685 disposed:false
+664 http fetch GET 200 https://registry.npmmirror.com/on-headers 177ms (cache miss)
+665 silly packumentCache full:https://registry.npmmirror.com/on-headers set size:3855 disposed:false
+666 http fetch GET 200 https://registry.npmmirror.com/handle-thing 103ms (cache miss)
+667 silly packumentCache full:https://registry.npmmirror.com/handle-thing set size:4608 disposed:false
+668 http fetch GET 200 https://registry.npmmirror.com/select-hose 101ms (cache miss)
+669 silly packumentCache full:https://registry.npmmirror.com/select-hose set size:2025 disposed:false
+670 http fetch GET 200 https://registry.npmmirror.com/spdy-transport 113ms (cache miss)
+671 silly packumentCache full:https://registry.npmmirror.com/spdy-transport set size:14582 disposed:false
+672 http fetch GET 200 https://registry.npmmirror.com/http-deceiver 117ms (cache miss)
+673 silly packumentCache full:https://registry.npmmirror.com/http-deceiver set size:3949 disposed:false
+674 silly placeDep node_modules/appium consola@3.4.2 OK for: @appium/docutils@2.4.3 want: 3.4.2
+675 silly placeDep node_modules/appium diff@9.0.0 OK for: @appium/docutils@2.4.3 want: 9.0.0
+676 silly placeDep node_modules/appium package-directory@8.2.0 OK for: @appium/docutils@2.4.3 want: 8.2.0
+677 silly placeDep node_modules/appium read-pkg@10.1.0 OK for: @appium/docutils@2.4.3 want: 10.1.0
+678 silly placeDep node_modules/appium yargs@18.0.0 OK for: @appium/docutils@2.4.3 want: 18.0.0
+679 silly placeDep node_modules/appium yargs-parser@22.0.0 OK for: @appium/docutils@2.4.3 want: 22.0.0
+680 silly fetch manifest find-up-simple@^1.0.0
+681 silly packumentCache full:https://registry.npmmirror.com/find-up-simple cache-miss
+682 silly fetch manifest @types/normalize-package-data@^2.4.4
+683 silly packumentCache full:https://registry.npmmirror.com/@types%2fnormalize-package-data cache-miss
+684 silly fetch manifest normalize-package-data@^8.0.0
+685 silly packumentCache full:https://registry.npmmirror.com/normalize-package-data cache-miss
+686 silly fetch manifest parse-json@^8.3.0
+687 silly packumentCache full:https://registry.npmmirror.com/parse-json cache-miss
+688 silly fetch manifest unicorn-magic@^0.4.0
+689 silly packumentCache full:https://registry.npmmirror.com/unicorn-magic cache-miss
+690 silly fetch manifest cliui@^9.0.1
+691 silly packumentCache full:https://registry.npmmirror.com/cliui cache-miss
+692 silly fetch manifest escalade@^3.1.1
+693 silly packumentCache full:https://registry.npmmirror.com/escalade cache-miss
+694 silly fetch manifest get-caller-file@^2.0.5
+695 silly packumentCache full:https://registry.npmmirror.com/get-caller-file cache-miss
+696 silly fetch manifest string-width@^7.2.0
+697 silly packumentCache full:https://registry.npmmirror.com/string-width cache-miss
+698 silly fetch manifest y18n@^5.0.5
+699 silly packumentCache full:https://registry.npmmirror.com/y18n cache-miss
+700 silly fetch manifest yargs-parser@^22.0.0
+701 silly packumentCache full:https://registry.npmmirror.com/yargs-parser cache-hit
+702 http fetch GET 200 https://registry.npmmirror.com/find-up-simple 121ms (cache miss)
+703 silly packumentCache full:https://registry.npmmirror.com/find-up-simple set size:2443 disposed:false
+704 http fetch GET 200 https://registry.npmmirror.com/parse-json 121ms (cache miss)
+705 silly packumentCache full:https://registry.npmmirror.com/parse-json set size:10810 disposed:false
+706 http fetch GET 200 https://registry.npmmirror.com/escalade 124ms (cache miss)
+707 silly packumentCache full:https://registry.npmmirror.com/escalade set size:6820 disposed:false
+708 http fetch GET 200 https://registry.npmmirror.com/cliui 126ms (cache miss)
+709 silly packumentCache full:https://registry.npmmirror.com/cliui set size:13583 disposed:false
+710 http fetch GET 200 https://registry.npmmirror.com/unicorn-magic 129ms (cache miss)
+711 silly packumentCache full:https://registry.npmmirror.com/unicorn-magic set size:2843 disposed:false
+712 http fetch GET 200 https://registry.npmmirror.com/get-caller-file 128ms (cache miss)
+713 silly packumentCache full:https://registry.npmmirror.com/get-caller-file set size:3962 disposed:false
+714 http fetch GET 200 https://registry.npmmirror.com/normalize-package-data 133ms (cache miss)
+715 silly packumentCache full:https://registry.npmmirror.com/normalize-package-data set size:24539 disposed:false
+716 http fetch GET 200 https://registry.npmmirror.com/y18n 131ms (cache miss)
+717 silly packumentCache full:https://registry.npmmirror.com/y18n set size:9331 disposed:false
+718 http fetch GET 200 https://registry.npmmirror.com/@types%2fnormalize-package-data 139ms (cache miss)
+719 silly packumentCache full:https://registry.npmmirror.com/@types%2fnormalize-package-data set size:3272 disposed:false
+720 http fetch GET 200 https://registry.npmmirror.com/string-width 134ms (cache miss)
+721 silly packumentCache full:https://registry.npmmirror.com/string-width set size:13505 disposed:false
+722 silly placeDep node_modules/appium console-control-strings@1.1.0 OK for: @appium/logger@2.0.8 want: 1.1.0
+723 silly placeDep node_modules/appium set-blocking@2.0.0 OK for: @appium/logger@2.0.8 want: 2.0.0
+724 silly placeDep node_modules/appium json-schema@0.4.0 OK for: @appium/schema@1.2.0 want: 0.4.0
+725 silly placeDep node_modules/appium @appium/tsconfig@1.1.2 OK for: @appium/support@7.2.3 want: 1.1.2
+726 silly placeDep node_modules/appium archiver@8.0.0 OK for: @appium/support@7.2.3 want: 8.0.0
+727 silly placeDep node_modules/appium base64-stream@1.0.0 OK for: @appium/support@7.2.3 want: 1.0.0
+728 silly placeDep node_modules/appium bluebird@3.7.2 OK for: @appium/support@7.2.3 want: 3.7.2
+729 silly placeDep node_modules/appium bplist-creator@0.1.1 OK for: @appium/support@7.2.3 want: 0.1.1
+730 silly placeDep node_modules/appium bplist-parser@0.3.2 OK for: @appium/support@7.2.3 want: 0.3.2
+731 silly placeDep node_modules/appium form-data@4.0.5 OK for: @appium/support@7.2.3 want: 4.0.5
+732 silly placeDep node_modules/appium get-stream@9.0.1 OK for: @appium/support@7.2.3 want: 9.0.1
+733 silly placeDep node_modules/appium glob@13.0.6 OK for: @appium/support@7.2.3 want: 13.0.6
+734 silly placeDep node_modules/appium jsftp@2.1.3 OK for: @appium/support@7.2.3 want: 2.1.3
+735 silly placeDep node_modules/appium klaw@4.1.0 OK for: @appium/support@7.2.3 want: 4.1.0
+736 silly placeDep node_modules/appium lockfile@1.0.4 OK for: @appium/support@7.2.3 want: 1.0.4
+737 silly placeDep node_modules/appium log-symbols@7.0.1 OK for: @appium/support@7.2.3 want: 7.0.1
+738 silly placeDep node_modules/appium ncp@2.0.0 OK for: @appium/support@7.2.3 want: 2.0.0
+739 silly placeDep node_modules/appium plist@4.0.0 OK for: @appium/support@7.2.3 want: 4.0.0
+740 silly placeDep node_modules/appium pluralize@8.0.0 OK for: @appium/support@7.2.3 want: 8.0.0
+741 silly placeDep node_modules/appium sanitize-filename@1.6.4 OK for: @appium/support@7.2.3 want: 1.6.4
+742 silly placeDep node_modules/appium sharp@0.34.5 OK for: @appium/support@7.2.3 want: 0.34.5
+743 silly placeDep node_modules/appium shell-quote@1.8.4 OK for: @appium/support@7.2.3 want: 1.8.4
+744 silly placeDep node_modules/appium supports-color@10.2.2 OK for: @appium/support@7.2.3 want: 10.2.2
+745 silly placeDep node_modules/appium uuid@14.0.0 OK for: @appium/support@7.2.3 want: 14.0.0
+746 silly placeDep node_modules/appium which@6.0.1 OK for: @appium/support@7.2.3 want: 6.0.1
+747 silly placeDep node_modules/appium yauzl@3.3.1 OK for: @appium/support@7.2.3 want: 3.3.1
+748 silly fetch manifest @tsconfig/node20@20.1.9
+749 silly packumentCache full:https://registry.npmmirror.com/@tsconfig%2fnode20 cache-miss
+750 silly fetch manifest async@^3.2.4
+751 silly packumentCache full:https://registry.npmmirror.com/async cache-hit
+752 silly fetch manifest buffer-crc32@^1.0.0
+753 silly packumentCache full:https://registry.npmmirror.com/buffer-crc32 cache-miss
+754 silly fetch manifest is-stream@^4.0.0
+755 silly packumentCache full:https://registry.npmmirror.com/is-stream cache-hit
+756 silly fetch manifest lazystream@^1.0.0
+757 silly packumentCache full:https://registry.npmmirror.com/lazystream cache-miss
+758 silly fetch manifest normalize-path@^3.0.0
+759 silly packumentCache full:https://registry.npmmirror.com/normalize-path cache-miss
+760 silly fetch manifest readable-stream@^4.0.0
+761 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+762 silly fetch manifest readdir-glob@^3.0.0
+763 silly packumentCache full:https://registry.npmmirror.com/readdir-glob cache-miss
+764 silly fetch manifest tar-stream@^3.0.0
+765 silly packumentCache full:https://registry.npmmirror.com/tar-stream cache-miss
+766 silly fetch manifest zip-stream@^7.0.2
+767 silly packumentCache full:https://registry.npmmirror.com/zip-stream cache-miss
+768 silly fetch manifest stream-buffers@2.2.x
+769 silly packumentCache full:https://registry.npmmirror.com/stream-buffers cache-miss
+770 silly fetch manifest big-integer@1.6.x
+771 silly packumentCache full:https://registry.npmmirror.com/big-integer cache-miss
+772 silly fetch manifest asynckit@^0.4.0
+773 silly packumentCache full:https://registry.npmmirror.com/asynckit cache-miss
+774 silly fetch manifest combined-stream@^1.0.8
+775 silly packumentCache full:https://registry.npmmirror.com/combined-stream cache-miss
+776 silly fetch manifest es-set-tostringtag@^2.1.0
+777 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag cache-miss
+778 silly fetch manifest hasown@^2.0.2
+779 silly packumentCache full:https://registry.npmmirror.com/hasown cache-miss
+780 silly fetch manifest mime-types@^2.1.12
+781 silly packumentCache full:https://registry.npmmirror.com/mime-types cache-hit
+782 silly fetch manifest @sec-ant/readable-stream@^0.4.1
+783 silly packumentCache full:https://registry.npmmirror.com/@sec-ant%2freadable-stream cache-miss
+784 silly fetch manifest is-stream@^4.0.1
+785 silly packumentCache full:https://registry.npmmirror.com/is-stream cache-hit
+786 silly fetch manifest minimatch@^10.2.2
+787 silly packumentCache full:https://registry.npmmirror.com/minimatch cache-miss
+788 silly fetch manifest minipass@^7.1.3
+789 silly packumentCache full:https://registry.npmmirror.com/minipass cache-miss
+790 silly fetch manifest path-scurry@^2.0.2
+791 silly packumentCache full:https://registry.npmmirror.com/path-scurry cache-miss
+792 silly fetch manifest debug@^3.1.0
+793 silly packumentCache full:https://registry.npmmirror.com/debug cache-hit
+794 silly fetch manifest ftp-response-parser@^1.0.1
+795 silly packumentCache full:https://registry.npmmirror.com/ftp-response-parser cache-miss
+796 silly fetch manifest parse-listing@^1.1.3
+797 silly packumentCache full:https://registry.npmmirror.com/parse-listing cache-miss
+798 http fetch GET 200 https://registry.npmmirror.com/normalize-path 56ms (cache miss)
+799 silly packumentCache full:https://registry.npmmirror.com/normalize-path set size:6181 disposed:false
+800 silly fetch manifest stream-combiner@^0.2.2
+801 silly packumentCache full:https://registry.npmmirror.com/stream-combiner cache-miss
+802 http fetch GET 200 https://registry.npmmirror.com/lazystream 69ms (cache miss)
+803 silly packumentCache full:https://registry.npmmirror.com/lazystream set size:4184 disposed:false
+804 silly fetch manifest unorm@^1.4.1
+805 silly packumentCache full:https://registry.npmmirror.com/unorm cache-miss
+806 http fetch GET 200 https://registry.npmmirror.com/@tsconfig%2fnode20 71ms (cache miss)
+807 silly packumentCache full:https://registry.npmmirror.com/@tsconfig%2fnode20 set size:6142 disposed:false
+808 silly fetch manifest signal-exit@^3.0.2
+809 silly packumentCache full:https://registry.npmmirror.com/signal-exit cache-miss
+810 http fetch GET 200 https://registry.npmmirror.com/buffer-crc32 72ms (cache miss)
+811 silly packumentCache full:https://registry.npmmirror.com/buffer-crc32 set size:8666 disposed:false
+812 silly fetch manifest is-unicode-supported@^2.0.0
+813 silly packumentCache full:https://registry.npmmirror.com/is-unicode-supported cache-hit
+814 silly fetch manifest yoctocolors@^2.1.1
+815 silly packumentCache full:https://registry.npmmirror.com/yoctocolors cache-miss
+816 http fetch GET 200 https://registry.npmmirror.com/readdir-glob 84ms (cache miss)
+817 silly packumentCache full:https://registry.npmmirror.com/readdir-glob set size:8138 disposed:false
+818 silly fetch manifest @xmldom/xmldom@^0.9.10
+819 silly packumentCache full:https://registry.npmmirror.com/@xmldom%2fxmldom cache-miss
+820 http fetch GET 200 https://registry.npmmirror.com/zip-stream 85ms (cache miss)
+821 silly packumentCache full:https://registry.npmmirror.com/zip-stream set size:18051 disposed:false
+822 silly fetch manifest xmlbuilder@^15.1.1
+823 silly packumentCache full:https://registry.npmmirror.com/xmlbuilder cache-miss
+824 http fetch GET 200 https://registry.npmmirror.com/stream-buffers 114ms (cache miss)
+825 silly packumentCache full:https://registry.npmmirror.com/stream-buffers set size:8129 disposed:false
+826 silly fetch manifest truncate-utf8-bytes@^1.0.0
+827 silly packumentCache full:https://registry.npmmirror.com/truncate-utf8-bytes cache-miss
+828 http fetch GET 200 https://registry.npmmirror.com/@sec-ant%2freadable-stream 124ms (cache miss)
+829 silly packumentCache full:https://registry.npmmirror.com/@sec-ant%2freadable-stream set size:12294 disposed:false
+830 silly fetch manifest @img/colour@^1.0.0
+831 silly packumentCache full:https://registry.npmmirror.com/@img%2fcolour cache-miss
+832 http fetch GET 200 https://registry.npmmirror.com/hasown 200ms (cache revalidated)
+833 silly packumentCache full:https://registry.npmmirror.com/hasown set size:18994 disposed:false
+834 silly fetch manifest detect-libc@^2.1.2
+835 silly packumentCache full:https://registry.npmmirror.com/detect-libc cache-miss
+836 http fetch GET 200 https://registry.npmmirror.com/es-set-tostringtag 202ms (cache revalidated)
+837 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag set size:22694 disposed:false
+838 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+839 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 cache-miss
+840 http fetch GET 200 https://registry.npmmirror.com/asynckit 204ms (cache revalidated)
+841 silly packumentCache full:https://registry.npmmirror.com/asynckit set size:19053 disposed:false
+842 silly fetch manifest @img/sharp-darwin-x64@0.34.5
+843 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-x64 cache-miss
+844 http fetch GET 200 https://registry.npmmirror.com/combined-stream 205ms (cache revalidated)
+845 silly packumentCache full:https://registry.npmmirror.com/combined-stream set size:34345 disposed:false
+846 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+847 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 cache-miss
+848 http fetch GET 200 https://registry.npmmirror.com/ftp-response-parser 207ms (cache miss)
+849 silly packumentCache full:https://registry.npmmirror.com/ftp-response-parser set size:1899 disposed:false
+850 silly fetch manifest @img/sharp-libvips-darwin-x64@1.2.4
+851 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 cache-miss
+852 http fetch GET 200 https://registry.npmmirror.com/parse-listing 209ms (cache miss)
+853 silly packumentCache full:https://registry.npmmirror.com/parse-listing set size:3881 disposed:false
+854 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+855 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm cache-miss
+856 http fetch GET 200 https://registry.npmmirror.com/tar-stream 219ms (cache miss)
+857 silly packumentCache full:https://registry.npmmirror.com/tar-stream set size:22487 disposed:false
+858 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+859 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 cache-miss
+860 http fetch GET 200 https://registry.npmmirror.com/path-scurry 214ms (cache miss)
+861 silly packumentCache full:https://registry.npmmirror.com/path-scurry set size:31548 disposed:false
+862 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+863 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 cache-miss
+864 http fetch GET 200 https://registry.npmmirror.com/minimatch 221ms (cache miss)
+865 silly packumentCache full:https://registry.npmmirror.com/minimatch set size:97383 disposed:false
+866 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+867 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 cache-miss
+868 http fetch GET 200 https://registry.npmmirror.com/big-integer 240ms (cache miss)
+869 silly packumentCache full:https://registry.npmmirror.com/big-integer set size:31046 disposed:false
+870 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+871 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x cache-miss
+872 http fetch GET 200 https://registry.npmmirror.com/stream-combiner 194ms (cache miss)
+873 silly packumentCache full:https://registry.npmmirror.com/stream-combiner set size:3145 disposed:false
+874 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+875 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 cache-miss
+876 http fetch GET 200 https://registry.npmmirror.com/unorm 184ms (cache miss)
+877 silly packumentCache full:https://registry.npmmirror.com/unorm set size:7367 disposed:false
+878 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+879 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+880 http fetch GET 200 https://registry.npmmirror.com/signal-exit 185ms (cache miss)
+881 silly packumentCache full:https://registry.npmmirror.com/signal-exit set size:12845 disposed:false
+882 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+883 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+884 http fetch GET 200 https://registry.npmmirror.com/yoctocolors 184ms (cache miss)
+885 silly packumentCache full:https://registry.npmmirror.com/yoctocolors set size:6782 disposed:false
+886 silly fetch manifest @img/sharp-linux-arm@0.34.5
+887 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm cache-miss
+888 http fetch GET 200 https://registry.npmmirror.com/@img%2fcolour 176ms (cache miss)
+889 silly packumentCache full:https://registry.npmmirror.com/@img%2fcolour set size:3036 disposed:false
+890 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+891 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm64 cache-miss
+892 http fetch GET 200 https://registry.npmmirror.com/xmlbuilder 221ms (cache miss)
+893 silly packumentCache full:https://registry.npmmirror.com/xmlbuilder set size:24200 disposed:false
+894 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+895 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 cache-miss
+896 http fetch GET 200 https://registry.npmmirror.com/detect-libc 125ms (cache miss)
+897 silly packumentCache full:https://registry.npmmirror.com/detect-libc set size:10958 disposed:false
+898 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+899 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 cache-miss
+900 http fetch GET 200 https://registry.npmmirror.com/@xmldom%2fxmldom 247ms (cache miss)
+901 silly packumentCache full:https://registry.npmmirror.com/@xmldom%2fxmldom set size:39510 disposed:false
+902 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+903 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-s390x cache-miss
+904 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 137ms (cache miss)
+905 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-arm64 set size:17810 disposed:false
+906 silly fetch manifest @img/sharp-linux-x64@0.34.5
+907 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-x64 cache-miss
+908 http fetch GET 200 https://registry.npmmirror.com/truncate-utf8-bytes 229ms (cache miss)
+909 silly packumentCache full:https://registry.npmmirror.com/truncate-utf8-bytes set size:1981 disposed:false
+910 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+911 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 cache-miss
+912 http fetch GET 200 https://registry.npmmirror.com/minipass 342ms (cache miss)
+913 silly packumentCache full:https://registry.npmmirror.com/minipass set size:57428 disposed:false
+914 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+915 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 cache-miss
+916 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-darwin-x64 143ms (cache miss)
+917 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-darwin-x64 set size:17942 disposed:false
+918 silly fetch manifest @img/sharp-wasm32@0.34.5
+919 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-wasm32 cache-miss
+920 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 135ms (cache miss)
+921 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-x64 set size:14922 disposed:false
+922 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+923 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-arm64 cache-miss
+924 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 143ms (cache miss)
+925 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-darwin-arm64 set size:15160 disposed:false
+926 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+927 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-ia32 cache-miss
+928 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 157ms (cache miss)
+929 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-riscv64 set size:9717 disposed:false
+930 silly fetch manifest @img/sharp-win32-x64@0.34.5
+931 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-x64 cache-miss
+932 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm 169ms (cache miss)
+933 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm set size:16313 disposed:false
+934 silly fetch manifest isexe@^4.0.0
+935 silly packumentCache full:https://registry.npmmirror.com/isexe cache-miss
+936 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x 162ms (cache miss)
+937 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-s390x set size:14446 disposed:false
+938 silly fetch manifest buffer-crc32@~0.2.3
+939 silly packumentCache full:https://registry.npmmirror.com/buffer-crc32 cache-hit
+940 silly fetch manifest pend@~1.2.0
+941 silly packumentCache full:https://registry.npmmirror.com/pend cache-miss
+942 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 153ms (cache miss)
+943 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-arm64 set size:15307 disposed:false
+944 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 183ms (cache miss)
+945 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-ppc64 set size:12640 disposed:false
+946 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 187ms (cache miss)
+947 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-arm64 set size:15610 disposed:false
+948 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 153ms (cache miss)
+949 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linuxmusl-x64 set size:14751 disposed:false
+950 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 158ms (cache miss)
+951 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-libvips-linux-x64 set size:15319 disposed:false
+952 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-arm 153ms (cache miss)
+953 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm set size:17534 disposed:false
+954 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 98ms (cache miss)
+955 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-riscv64 set size:6338 disposed:false
+956 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 119ms (cache miss)
+957 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-ppc64 set size:10435 disposed:false
+958 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-x64 87ms (cache miss)
+959 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-x64 set size:17543 disposed:false
+960 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-arm64 123ms (cache miss)
+961 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-arm64 set size:17493 disposed:false
+962 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 84ms (cache miss)
+963 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-arm64 set size:17514 disposed:false
+964 http fetch GET 200 https://registry.npmmirror.com/isexe 78ms (cache miss)
+965 silly packumentCache full:https://registry.npmmirror.com/isexe set size:7230 disposed:false
+966 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-ia32 123ms (cache miss)
+967 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-ia32 set size:18319 disposed:false
+968 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 127ms (cache miss)
+969 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linuxmusl-x64 set size:17676 disposed:false
+970 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-linux-s390x 142ms (cache miss)
+971 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-linux-s390x set size:17305 disposed:false
+972 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-wasm32 133ms (cache miss)
+973 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-wasm32 set size:17582 disposed:false
+974 http fetch GET 200 https://registry.npmmirror.com/pend 85ms (cache miss)
+975 silly packumentCache full:https://registry.npmmirror.com/pend set size:2272 disposed:false
+976 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-x64 106ms (cache miss)
+977 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-x64 set size:18229 disposed:false
+978 http fetch GET 200 https://registry.npmmirror.com/@img%2fsharp-win32-arm64 142ms (cache miss)
+979 silly packumentCache full:https://registry.npmmirror.com/@img%2fsharp-win32-arm64 set size:10082 disposed:false
+980 silly placeDep node_modules/appium @tsconfig/node20@20.1.9 OK for: @appium/tsconfig@1.1.2 want: 20.1.9
+981 silly placeDep node_modules/appium kleur@4.1.5 OK for: @sidvind/better-ajv-errors@5.0.0 want: ^4.1.0
+982 silly placeDep node_modules/appium fast-deep-equal@3.1.3 OK for: ajv@8.20.0 want: ^3.1.3
+983 silly placeDep node_modules/appium fast-uri@3.1.2 OK for: ajv@8.20.0 want: ^3.0.1
+984 silly placeDep node_modules/appium json-schema-traverse@1.0.0 OK for: ajv@8.20.0 want: ^1.0.0
+985 silly placeDep node_modules/appium require-from-string@2.0.2 OK for: ajv@8.20.0 want: ^2.0.2
+986 silly placeDep node_modules/appium async@3.2.6 OK for: archiver@8.0.0 want: ^3.2.4
+987 silly placeDep node_modules/appium buffer-crc32@1.0.0 OK for: archiver@8.0.0 want: ^1.0.0
+988 silly placeDep node_modules/appium is-stream@4.0.1 OK for: archiver@8.0.0 want: ^4.0.0
+989 silly placeDep node_modules/appium lazystream@1.0.1 OK for: archiver@8.0.0 want: ^1.0.0
+990 silly placeDep node_modules/appium normalize-path@3.0.0 OK for: archiver@8.0.0 want: ^3.0.0
+991 silly placeDep node_modules/appium readable-stream@4.7.0 OK for: archiver@8.0.0 want: ^4.0.0
+992 silly placeDep node_modules/appium readdir-glob@3.0.0 OK for: archiver@8.0.0 want: ^3.0.0
+993 silly placeDep node_modules/appium tar-stream@3.2.0 OK for: archiver@8.0.0 want: ^3.0.0
+994 silly placeDep node_modules/appium zip-stream@7.0.5 OK for: archiver@8.0.0 want: ^7.0.2
+995 silly fetch manifest readable-stream@^2.0.5
+996 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+997 silly fetch manifest abort-controller@^3.0.0
+998 silly packumentCache full:https://registry.npmmirror.com/abort-controller cache-miss
+999 silly fetch manifest buffer@^6.0.3
+1000 silly packumentCache full:https://registry.npmmirror.com/buffer cache-miss
+1001 silly fetch manifest events@^3.3.0
+1002 silly packumentCache full:https://registry.npmmirror.com/events cache-miss
+1003 silly fetch manifest process@^0.11.10
+1004 silly packumentCache full:https://registry.npmmirror.com/process cache-miss
+1005 silly fetch manifest string_decoder@^1.3.0
+1006 silly packumentCache full:https://registry.npmmirror.com/string_decoder cache-miss
+1007 silly fetch manifest b4a@^1.6.4
+1008 silly packumentCache full:https://registry.npmmirror.com/b4a cache-miss
+1009 silly fetch manifest bare-fs@^4.5.5
+1010 silly packumentCache full:https://registry.npmmirror.com/bare-fs cache-miss
+1011 silly fetch manifest fast-fifo@^1.2.0
+1012 silly packumentCache full:https://registry.npmmirror.com/fast-fifo cache-miss
+1013 silly fetch manifest streamx@^2.15.0
+1014 silly packumentCache full:https://registry.npmmirror.com/streamx cache-miss
+1015 silly fetch manifest compress-commons@^7.0.0
+1016 silly packumentCache full:https://registry.npmmirror.com/compress-commons cache-miss
+1017 http fetch GET 200 https://registry.npmmirror.com/fast-fifo 172ms (cache miss)
+1018 silly packumentCache full:https://registry.npmmirror.com/fast-fifo set size:4763 disposed:false
+1019 http fetch GET 200 https://registry.npmmirror.com/abort-controller 185ms (cache miss)
+1020 silly packumentCache full:https://registry.npmmirror.com/abort-controller set size:6737 disposed:false
+1021 http fetch GET 200 https://registry.npmmirror.com/buffer 196ms (cache miss)
+1022 silly packumentCache full:https://registry.npmmirror.com/buffer set size:45435 disposed:false
+1023 http fetch GET 200 https://registry.npmmirror.com/events 207ms (cache miss)
+1024 silly packumentCache full:https://registry.npmmirror.com/events set size:6649 disposed:false
+1025 http fetch GET 200 https://registry.npmmirror.com/string_decoder 207ms (cache miss)
+1026 silly packumentCache full:https://registry.npmmirror.com/string_decoder set size:5759 disposed:false
+1027 http fetch GET 200 https://registry.npmmirror.com/streamx 205ms (cache miss)
+1028 silly packumentCache full:https://registry.npmmirror.com/streamx set size:36035 disposed:false
+1029 http fetch GET 200 https://registry.npmmirror.com/compress-commons 207ms (cache miss)
+1030 silly packumentCache full:https://registry.npmmirror.com/compress-commons set size:14645 disposed:false
+1031 http fetch GET 200 https://registry.npmmirror.com/process 209ms (cache miss)
+1032 silly packumentCache full:https://registry.npmmirror.com/process set size:6701 disposed:false
+1033 http fetch GET 200 https://registry.npmmirror.com/b4a 228ms (cache miss)
+1034 silly packumentCache full:https://registry.npmmirror.com/b4a set size:22073 disposed:false
+1035 http fetch GET 200 https://registry.npmmirror.com/bare-fs 247ms (cache miss)
+1036 silly packumentCache full:https://registry.npmmirror.com/bare-fs set size:38284 disposed:false
+1037 silly placeDep node_modules/appium p-limit@7.3.0 OK for: asyncbox@6.3.0 want: ^7.2.0
+1038 silly fetch manifest yocto-queue@^1.2.1
+1039 silly packumentCache full:https://registry.npmmirror.com/yocto-queue cache-miss
+1040 http fetch GET 200 https://registry.npmmirror.com/yocto-queue 74ms (cache miss)
+1041 silly packumentCache full:https://registry.npmmirror.com/yocto-queue set size:4829 disposed:false
+1042 silly placeDep node_modules/appium follow-redirects@1.16.0 OK for: axios@1.16.1 want: ^1.16.0
+1043 silly placeDep node_modules/appium https-proxy-agent@5.0.1 OK for: axios@1.16.1 want: ^5.0.1
+1044 silly placeDep node_modules/appium proxy-from-env@2.1.0 OK for: axios@1.16.1 want: ^2.1.0
+1045 silly fetch manifest agent-base@6
+1046 silly packumentCache full:https://registry.npmmirror.com/agent-base cache-miss
+1047 silly fetch manifest debug@4
+1048 silly packumentCache full:https://registry.npmmirror.com/debug cache-hit
+1049 http fetch GET 200 https://registry.npmmirror.com/agent-base 60ms (cache revalidated)
+1050 silly packumentCache full:https://registry.npmmirror.com/agent-base set size:65554 disposed:false
+1051 silly placeDep node_modules/appium bytes@3.1.2 OK for: body-parser@2.2.2 want: ^3.1.2
+1052 silly placeDep node_modules/appium content-type@1.0.5 OK for: body-parser@2.2.2 want: ^1.0.5
+1053 silly placeDep node_modules/appium debug@4.4.3 OK for: body-parser@2.2.2 want: ^4.4.3
+1054 silly placeDep node_modules/appium http-errors@2.0.1 OK for: body-parser@2.2.2 want: ^2.0.0
+1055 silly placeDep node_modules/appium iconv-lite@0.7.2 OK for: body-parser@2.2.2 want: ^0.7.0
+1056 silly placeDep node_modules/appium on-finished@2.4.1 OK for: body-parser@2.2.2 want: ^2.4.1
+1057 silly placeDep node_modules/appium qs@6.15.2 OK for: body-parser@2.2.2 want: ^6.14.1
+1058 silly placeDep node_modules/appium raw-body@3.0.2 OK for: body-parser@2.2.2 want: ^3.0.1
+1059 silly placeDep node_modules/appium type-is@2.1.0 OK for: body-parser@2.2.2 want: ^2.0.1
+1060 silly fetch manifest ms@^2.1.3
+1061 silly packumentCache full:https://registry.npmmirror.com/ms cache-hit
+1062 silly fetch manifest inherits@~2.0.4
+1063 silly packumentCache full:https://registry.npmmirror.com/inherits cache-miss
+1064 silly fetch manifest setprototypeof@~1.2.0
+1065 silly packumentCache full:https://registry.npmmirror.com/setprototypeof cache-miss
+1066 silly fetch manifest statuses@~2.0.2
+1067 silly packumentCache full:https://registry.npmmirror.com/statuses cache-hit
+1068 silly fetch manifest toidentifier@~1.0.1
+1069 silly packumentCache full:https://registry.npmmirror.com/toidentifier cache-miss
+1070 silly fetch manifest safer-buffer@>= 2.1.2 < 3.0.0
+1071 silly packumentCache full:https://registry.npmmirror.com/safer-buffer cache-miss
+1072 silly fetch manifest ee-first@1.1.1
+1073 silly packumentCache full:https://registry.npmmirror.com/ee-first cache-miss
+1074 silly fetch manifest side-channel@^1.1.0
+1075 silly packumentCache full:https://registry.npmmirror.com/side-channel cache-miss
+1076 silly fetch manifest unpipe@~1.0.0
+1077 silly packumentCache full:https://registry.npmmirror.com/unpipe cache-miss
+1078 silly fetch manifest content-type@^2.0.0
+1079 silly packumentCache full:https://registry.npmmirror.com/content-type cache-hit
+1080 silly fetch manifest media-typer@^1.1.0
+1081 silly packumentCache full:https://registry.npmmirror.com/media-typer cache-miss
+1082 http fetch GET 200 https://registry.npmmirror.com/safer-buffer 60ms (cache revalidated)
+1083 silly packumentCache full:https://registry.npmmirror.com/safer-buffer set size:18118 disposed:false
+1084 http fetch GET 200 https://registry.npmmirror.com/inherits 73ms (cache revalidated)
+1085 silly packumentCache full:https://registry.npmmirror.com/inherits set size:11198 disposed:false
+1086 http fetch GET 200 https://registry.npmmirror.com/setprototypeof 93ms (cache revalidated)
+1087 silly packumentCache full:https://registry.npmmirror.com/setprototypeof set size:12515 disposed:false
+1088 http fetch GET 200 https://registry.npmmirror.com/unpipe 92ms (cache revalidated)
+1089 silly packumentCache full:https://registry.npmmirror.com/unpipe set size:3621 disposed:false
+1090 http fetch GET 200 https://registry.npmmirror.com/ee-first 94ms (cache revalidated)
+1091 silly packumentCache full:https://registry.npmmirror.com/ee-first set size:15347 disposed:false
+1092 http fetch GET 200 https://registry.npmmirror.com/toidentifier 95ms (cache revalidated)
+1093 silly packumentCache full:https://registry.npmmirror.com/toidentifier set size:10098 disposed:false
+1094 http fetch GET 200 https://registry.npmmirror.com/media-typer 94ms (cache revalidated)
+1095 silly packumentCache full:https://registry.npmmirror.com/media-typer set size:18844 disposed:false
+1096 http fetch GET 200 https://registry.npmmirror.com/side-channel 96ms (cache updated)
+1097 silly packumentCache full:https://registry.npmmirror.com/side-channel set size:5472 disposed:false
+1098 silly placeDep node_modules/appium stream-buffers@2.2.0 OK for: bplist-creator@0.1.1 want: 2.2.x
+1099 silly placeDep node_modules/appium big-integer@1.6.52 OK for: bplist-parser@0.3.2 want: 1.6.x
+1100 silly placeDep node_modules/appium ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+1101 silly placeDep node_modules/appium accepts@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+1102 silly placeDep node_modules/appium content-disposition@1.1.0 OK for: express@5.2.1 want: ^1.0.0
+1103 silly placeDep node_modules/appium cookie@0.7.2 OK for: express@5.2.1 want: ^0.7.1
+1104 silly placeDep node_modules/appium cookie-signature@1.2.2 OK for: express@5.2.1 want: ^1.2.1
+1105 silly placeDep node_modules/appium depd@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+1106 silly placeDep node_modules/appium encodeurl@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+1107 silly placeDep node_modules/appium escape-html@1.0.3 OK for: express@5.2.1 want: ^1.0.3
+1108 silly placeDep node_modules/appium etag@1.8.1 OK for: express@5.2.1 want: ^1.8.1
+1109 silly placeDep node_modules/appium finalhandler@2.1.1 OK for: express@5.2.1 want: ^2.1.0
+1110 silly placeDep node_modules/appium fresh@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+1111 silly placeDep node_modules/appium merge-descriptors@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+1112 silly placeDep node_modules/appium mime-types@3.0.2 OK for: express@5.2.1 want: ^3.0.0
+1113 silly placeDep node_modules/appium once@1.4.0 OK for: express@5.2.1 want: ^1.4.0
+1114 silly placeDep node_modules/appium parseurl@1.3.3 OK for: express@5.2.1 want: ^1.3.3
+1115 silly placeDep node_modules/appium proxy-addr@2.0.7 OK for: express@5.2.1 want: ^2.0.7
+1116 silly placeDep node_modules/appium range-parser@1.2.1 OK for: express@5.2.1 want: ^1.2.1
+1117 silly placeDep node_modules/appium router@2.2.0 OK for: express@5.2.1 want: ^2.2.0
+1118 silly placeDep node_modules/appium send@1.2.1 OK for: express@5.2.1 want: ^1.1.0
+1119 silly placeDep node_modules/appium serve-static@2.2.1 OK for: express@5.2.1 want: ^2.2.0
+1120 silly placeDep node_modules/appium statuses@2.0.2 OK for: express@5.2.1 want: ^2.0.1
+1121 silly placeDep node_modules/appium vary@1.1.2 OK for: express@5.2.1 want: ^1.1.2
+1122 silly fetch manifest negotiator@^1.0.0
+1123 silly packumentCache full:https://registry.npmmirror.com/negotiator cache-miss
+1124 silly fetch manifest mime-db@^1.54.0
+1125 silly packumentCache full:https://registry.npmmirror.com/mime-db cache-miss
+1126 silly fetch manifest wrappy@1
+1127 silly packumentCache full:https://registry.npmmirror.com/wrappy cache-miss
+1128 silly fetch manifest forwarded@0.2.0
+1129 silly packumentCache full:https://registry.npmmirror.com/forwarded cache-miss
+1130 silly fetch manifest ipaddr.js@1.9.1
+1131 silly packumentCache full:https://registry.npmmirror.com/ipaddr.js cache-miss
+1132 silly fetch manifest is-promise@^4.0.0
+1133 silly packumentCache full:https://registry.npmmirror.com/is-promise cache-miss
+1134 silly fetch manifest statuses@^2.0.2
+1135 silly packumentCache full:https://registry.npmmirror.com/statuses cache-hit
+1136 http fetch GET 200 https://registry.npmmirror.com/wrappy 62ms (cache revalidated)
+1137 silly packumentCache full:https://registry.npmmirror.com/wrappy set size:6604 disposed:false
+1138 http fetch GET 200 https://registry.npmmirror.com/forwarded 62ms (cache revalidated)
+1139 silly packumentCache full:https://registry.npmmirror.com/forwarded set size:10169 disposed:false
+1140 http fetch GET 200 https://registry.npmmirror.com/is-promise 63ms (cache revalidated)
+1141 silly packumentCache full:https://registry.npmmirror.com/is-promise set size:13935 disposed:false
+1142 http fetch GET 200 https://registry.npmmirror.com/negotiator 64ms (cache revalidated)
+1143 silly packumentCache full:https://registry.npmmirror.com/negotiator set size:52505 disposed:false
+1144 http fetch GET 200 https://registry.npmmirror.com/ipaddr.js 64ms (cache revalidated)
+1145 silly packumentCache full:https://registry.npmmirror.com/ipaddr.js set size:65749 disposed:false
+1146 http fetch GET 200 https://registry.npmmirror.com/mime-db 66ms (cache revalidated)
+1147 silly packumentCache full:https://registry.npmmirror.com/mime-db set size:147903 disposed:false
+1148 silly placeDep node_modules/appium negotiator@1.0.0 OK for: accepts@2.0.0 want: ^1.0.0
+1149 silly placeDep node_modules/appium asynckit@0.4.0 OK for: form-data@4.0.5 want: ^0.4.0
+1150 silly placeDep node_modules/appium combined-stream@1.0.8 OK for: form-data@4.0.5 want: ^1.0.8
+1151 silly placeDep node_modules/appium es-set-tostringtag@2.1.0 OK for: form-data@4.0.5 want: ^2.1.0
+1152 silly placeDep node_modules/appium hasown@2.0.4 OK for: form-data@4.0.5 want: ^2.0.2
+1153 silly placeDep node_modules/appium/node_modules/form-data mime-types@2.1.35 OK for: form-data@4.0.5 want: ^2.1.12
+1154 silly fetch manifest delayed-stream@~1.0.0
+1155 silly packumentCache full:https://registry.npmmirror.com/delayed-stream cache-miss
+1156 silly fetch manifest es-errors@^1.3.0
+1157 silly packumentCache full:https://registry.npmmirror.com/es-errors cache-miss
+1158 silly fetch manifest get-intrinsic@^1.2.6
+1159 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic cache-miss
+1160 silly fetch manifest has-tostringtag@^1.0.2
+1161 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag cache-miss
+1162 silly fetch manifest function-bind@^1.1.2
+1163 silly packumentCache full:https://registry.npmmirror.com/function-bind cache-miss
+1164 silly fetch manifest mime-db@1.52.0
+1165 silly packumentCache full:https://registry.npmmirror.com/mime-db cache-hit
+1166 http fetch GET 200 https://registry.npmmirror.com/get-intrinsic 57ms (cache revalidated)
+1167 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic set size:57532 disposed:false
+1168 http fetch GET 200 https://registry.npmmirror.com/es-errors 64ms (cache revalidated)
+1169 silly packumentCache full:https://registry.npmmirror.com/es-errors set size:17576 disposed:false
+1170 http fetch GET 200 https://registry.npmmirror.com/has-tostringtag 67ms (cache revalidated)
+1171 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag set size:13246 disposed:false
+1172 http fetch GET 200 https://registry.npmmirror.com/function-bind 162ms (cache revalidated)
+1173 silly packumentCache full:https://registry.npmmirror.com/function-bind set size:15630 disposed:false
+1174 http fetch GET 200 https://registry.npmmirror.com/delayed-stream 165ms (cache revalidated)
+1175 silly packumentCache full:https://registry.npmmirror.com/delayed-stream set size:16626 disposed:false
+1176 silly placeDep node_modules/appium delayed-stream@1.0.0 OK for: combined-stream@1.0.8 want: ~1.0.0
+1177 silly placeDep node_modules/appium es-errors@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.3.0
+1178 silly placeDep node_modules/appium get-intrinsic@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.2.6
+1179 silly placeDep node_modules/appium has-tostringtag@1.0.2 OK for: es-set-tostringtag@2.1.0 want: ^1.0.2
+1180 silly fetch manifest call-bind-apply-helpers@^1.0.2
+1181 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers cache-miss
+1182 silly fetch manifest es-define-property@^1.0.1
+1183 silly packumentCache full:https://registry.npmmirror.com/es-define-property cache-miss
+1184 silly fetch manifest es-object-atoms@^1.1.1
+1185 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms cache-miss
+1186 silly fetch manifest get-proto@^1.0.1
+1187 silly packumentCache full:https://registry.npmmirror.com/get-proto cache-miss
+1188 silly fetch manifest gopd@^1.2.0
+1189 silly packumentCache full:https://registry.npmmirror.com/gopd cache-miss
+1190 silly fetch manifest has-symbols@^1.1.0
+1191 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+1192 silly fetch manifest math-intrinsics@^1.1.0
+1193 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics cache-miss
+1194 silly fetch manifest has-symbols@^1.0.3
+1195 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+1196 http fetch GET 200 https://registry.npmmirror.com/call-bind-apply-helpers 53ms (cache revalidated)
+1197 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers set size:13140 disposed:false
+1198 http fetch GET 200 https://registry.npmmirror.com/math-intrinsics 62ms (cache revalidated)
+1199 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics set size:9530 disposed:false
+1200 http fetch GET 200 https://registry.npmmirror.com/gopd 63ms (cache revalidated)
+1201 silly packumentCache full:https://registry.npmmirror.com/gopd set size:11756 disposed:false
+1202 http fetch GET 200 https://registry.npmmirror.com/es-define-property 67ms (cache revalidated)
+1203 silly packumentCache full:https://registry.npmmirror.com/es-define-property set size:8807 disposed:false
+1204 http fetch GET 200 https://registry.npmmirror.com/has-symbols 68ms (cache revalidated)
+1205 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:19589 disposed:false
+1206 http fetch GET 200 https://registry.npmmirror.com/has-symbols 69ms (cache revalidated)
+1207 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:19589 disposed:false
+1208 silly packumentCache full:https://registry.npmmirror.com/has-symbols dispose
+1209 http fetch GET 200 https://registry.npmmirror.com/get-proto 71ms (cache revalidated)
+1210 silly packumentCache full:https://registry.npmmirror.com/get-proto set size:8565 disposed:false
+1211 http fetch GET 200 https://registry.npmmirror.com/es-object-atoms 77ms (cache revalidated)
+1212 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms set size:18936 disposed:false
+1213 silly placeDep node_modules/appium call-bind-apply-helpers@1.0.2 OK for: get-intrinsic@1.3.0 want: ^1.0.2
+1214 silly placeDep node_modules/appium es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+1215 silly placeDep node_modules/appium es-object-atoms@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+1216 silly placeDep node_modules/appium function-bind@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.2
+1217 silly placeDep node_modules/appium get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+1218 silly placeDep node_modules/appium gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+1219 silly placeDep node_modules/appium has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+1220 silly placeDep node_modules/appium math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+1221 silly fetch manifest dunder-proto@^1.0.1
+1222 silly packumentCache full:https://registry.npmmirror.com/dunder-proto cache-miss
+1223 http fetch GET 200 https://registry.npmmirror.com/dunder-proto 68ms (cache revalidated)
+1224 silly packumentCache full:https://registry.npmmirror.com/dunder-proto set size:8521 disposed:false
+1225 silly placeDep node_modules/appium dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+1226 silly placeDep node_modules/appium @sec-ant/readable-stream@0.4.1 OK for: get-stream@9.0.1 want: ^0.4.1
+1227 silly placeDep node_modules/appium minimatch@10.2.5 OK for: glob@13.0.6 want: ^10.2.2
+1228 silly placeDep node_modules/appium minipass@7.1.3 OK for: glob@13.0.6 want: ^7.1.3
+1229 silly placeDep node_modules/appium path-scurry@2.0.2 OK for: glob@13.0.6 want: ^2.0.2
+1230 silly fetch manifest brace-expansion@^5.0.5
+1231 silly packumentCache full:https://registry.npmmirror.com/brace-expansion cache-miss
+1232 http fetch GET 200 https://registry.npmmirror.com/brace-expansion 42ms (cache miss)
+1233 silly packumentCache full:https://registry.npmmirror.com/brace-expansion set size:14194 disposed:false
+1234 silly placeDep node_modules/appium inherits@2.0.4 OK for: http-errors@2.0.1 want: ~2.0.4
+1235 silly placeDep node_modules/appium setprototypeof@1.2.0 OK for: http-errors@2.0.1 want: ~1.2.0
+1236 silly placeDep node_modules/appium toidentifier@1.0.1 OK for: http-errors@2.0.1 want: ~1.0.1
+1237 silly placeDep node_modules/appium agent-base@6.0.2 OK for: https-proxy-agent@5.0.1 want: 6
+1238 silly placeDep node_modules/appium safer-buffer@2.1.2 OK for: iconv-lite@0.7.2 want: >= 2.1.2 < 3.0.0
+1239 silly placeDep node_modules/appium/node_modules/jsftp debug@3.2.7 OK for: jsftp@2.1.3 want: ^3.1.0
+1240 silly placeDep node_modules/appium ftp-response-parser@1.0.1 OK for: jsftp@2.1.3 want: ^1.0.1
+1241 silly placeDep node_modules/appium parse-listing@1.1.3 OK for: jsftp@2.1.3 want: ^1.1.3
+1242 silly placeDep node_modules/appium stream-combiner@0.2.2 OK for: jsftp@2.1.3 want: ^0.2.2
+1243 silly placeDep node_modules/appium unorm@1.6.0 OK for: jsftp@2.1.3 want: ^1.4.1
+1244 silly fetch manifest readable-stream@^1.0.31
+1245 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+1246 silly fetch manifest duplexer@~0.1.1
+1247 silly packumentCache full:https://registry.npmmirror.com/duplexer cache-miss
+1248 silly fetch manifest through@~2.3.4
+1249 silly packumentCache full:https://registry.npmmirror.com/through cache-miss
+1250 http fetch GET 200 https://registry.npmmirror.com/through 67ms (cache miss)
+1251 silly packumentCache full:https://registry.npmmirror.com/through set size:7128 disposed:false
+1252 http fetch GET 200 https://registry.npmmirror.com/duplexer 93ms (cache miss)
+1253 silly packumentCache full:https://registry.npmmirror.com/duplexer set size:2803 disposed:false
+1254 silly placeDep node_modules/appium/node_modules/ftp-response-parser readable-stream@1.1.14 OK for: ftp-response-parser@1.0.1 want: ^1.0.31
+1255 silly fetch manifest core-util-is@~1.0.0
+1256 silly packumentCache full:https://registry.npmmirror.com/core-util-is cache-miss
+1257 silly fetch manifest isarray@0.0.1
+1258 silly packumentCache full:https://registry.npmmirror.com/isarray cache-miss
+1259 silly fetch manifest string_decoder@~0.10.x
+1260 silly packumentCache full:https://registry.npmmirror.com/string_decoder cache-hit
+1261 http fetch GET 200 https://registry.npmmirror.com/core-util-is 45ms (cache miss)
+1262 silly packumentCache full:https://registry.npmmirror.com/core-util-is set size:1796 disposed:false
+1263 http fetch GET 200 https://registry.npmmirror.com/isarray 67ms (cache miss)
+1264 silly packumentCache full:https://registry.npmmirror.com/isarray set size:3703 disposed:false
+1265 silly placeDep node_modules/appium/node_modules/lazystream readable-stream@2.3.8 OK for: lazystream@1.0.1 want: ^2.0.5
+1266 silly fetch manifest isarray@~1.0.0
+1267 silly packumentCache full:https://registry.npmmirror.com/isarray cache-hit
+1268 silly fetch manifest process-nextick-args@~2.0.0
+1269 silly packumentCache full:https://registry.npmmirror.com/process-nextick-args cache-miss
+1270 silly fetch manifest safe-buffer@~5.1.1
+1271 silly packumentCache full:https://registry.npmmirror.com/safe-buffer cache-hit
+1272 silly fetch manifest string_decoder@~1.1.1
+1273 silly packumentCache full:https://registry.npmmirror.com/string_decoder cache-hit
+1274 silly fetch manifest util-deprecate@~1.0.1
+1275 silly packumentCache full:https://registry.npmmirror.com/util-deprecate cache-miss
+1276 http fetch GET 200 https://registry.npmmirror.com/process-nextick-args 60ms (cache miss)
+1277 silly packumentCache full:https://registry.npmmirror.com/process-nextick-args set size:3341 disposed:false
+1278 http fetch GET 200 https://registry.npmmirror.com/util-deprecate 62ms (cache miss)
+1279 silly packumentCache full:https://registry.npmmirror.com/util-deprecate set size:2289 disposed:false
+1280 silly placeDep node_modules/appium signal-exit@3.0.7 OK for: lockfile@1.0.4 want: ^3.0.2
+1281 silly placeDep node_modules/appium is-unicode-supported@2.1.0 OK for: log-symbols@7.0.1 want: ^2.0.0
+1282 silly placeDep node_modules/appium yoctocolors@2.1.2 OK for: log-symbols@7.0.1 want: ^2.1.1
+1283 silly placeDep node_modules/appium/node_modules/method-override debug@3.1.0 OK for: method-override@3.0.0 want: 3.1.0
+1284 silly placeDep node_modules/appium methods@1.1.2 OK for: method-override@3.0.0 want: ~1.1.2
+1285 silly fetch manifest ms@2.0.0
+1286 silly packumentCache full:https://registry.npmmirror.com/ms cache-hit
+1287 silly placeDep node_modules/appium mime-db@1.54.0 OK for: mime-types@3.0.2 want: ^1.54.0
+1288 silly placeDep node_modules/appium brace-expansion@5.0.6 OK for: minimatch@10.2.5 want: ^5.0.5
+1289 silly fetch manifest balanced-match@^4.0.2
+1290 silly packumentCache full:https://registry.npmmirror.com/balanced-match cache-miss
+1291 http fetch GET 200 https://registry.npmmirror.com/balanced-match 50ms (cache miss)
+1292 silly packumentCache full:https://registry.npmmirror.com/balanced-match set size:7522 disposed:false
+1293 silly placeDep node_modules/appium balanced-match@4.0.4 OK for: brace-expansion@5.0.6 want: ^4.0.2
+1294 silly placeDep node_modules/appium basic-auth@2.0.1 OK for: morgan@1.10.1 want: ~2.0.1
+1295 silly placeDep node_modules/appium/node_modules/morgan debug@2.6.9 OK for: morgan@1.10.1 want: 2.6.9
+1296 silly placeDep node_modules/appium/node_modules/morgan on-finished@2.3.0 OK for: morgan@1.10.1 want: ~2.3.0
+1297 silly placeDep node_modules/appium on-headers@1.1.0 OK for: morgan@1.10.1 want: ~1.1.0
+1298 silly fetch manifest safe-buffer@5.1.2
+1299 silly packumentCache full:https://registry.npmmirror.com/safe-buffer cache-hit
+1300 silly placeDep node_modules/appium safe-buffer@5.1.2 OK for: basic-auth@2.0.1 want: 5.1.2
+1301 silly placeDep node_modules/appium ee-first@1.1.1 OK for: on-finished@2.4.1 want: 1.1.1
+1302 silly placeDep node_modules/appium wrappy@1.0.2 OK for: once@1.4.0 want: 1
+1303 silly placeDep node_modules/appium bl@4.1.0 OK for: ora@5.4.1 want: ^4.1.0
+1304 silly placeDep node_modules/appium chalk@4.1.2 OK for: ora@5.4.1 want: ^4.1.0
+1305 silly placeDep node_modules/appium cli-cursor@3.1.0 OK for: ora@5.4.1 want: ^3.1.0
+1306 silly placeDep node_modules/appium cli-spinners@2.9.2 OK for: ora@5.4.1 want: ^2.5.0
+1307 silly placeDep node_modules/appium is-interactive@1.0.0 OK for: ora@5.4.1 want: ^1.0.0
+1308 silly placeDep node_modules/appium/node_modules/ora is-unicode-supported@0.1.0 OK for: ora@5.4.1 want: ^0.1.0
+1309 silly placeDep node_modules/appium/node_modules/ora log-symbols@4.1.0 OK for: ora@5.4.1 want: ^4.1.0
+1310 silly placeDep node_modules/appium strip-ansi@6.0.1 OK for: ora@5.4.1 want: ^6.0.0
+1311 silly placeDep node_modules/appium wcwidth@1.0.1 OK for: ora@5.4.1 want: ^1.0.1
+1312 silly fetch manifest buffer@^5.5.0
+1313 silly packumentCache full:https://registry.npmmirror.com/buffer cache-hit
+1314 silly fetch manifest ansi-styles@^4.1.0
+1315 silly packumentCache full:https://registry.npmmirror.com/ansi-styles cache-miss
+1316 silly fetch manifest supports-color@^7.1.0
+1317 silly packumentCache full:https://registry.npmmirror.com/supports-color cache-hit
+1318 silly fetch manifest restore-cursor@^3.1.0
+1319 silly packumentCache full:https://registry.npmmirror.com/restore-cursor cache-miss
+1320 silly fetch manifest ansi-regex@^5.0.1
+1321 silly packumentCache full:https://registry.npmmirror.com/ansi-regex cache-miss
+1322 silly fetch manifest defaults@^1.0.3
+1323 silly packumentCache full:https://registry.npmmirror.com/defaults cache-miss
+1324 http fetch GET 200 https://registry.npmmirror.com/ansi-styles 39ms (cache miss)
+1325 silly packumentCache full:https://registry.npmmirror.com/ansi-styles set size:13769 disposed:false
+1326 http fetch GET 200 https://registry.npmmirror.com/restore-cursor 57ms (cache miss)
+1327 silly packumentCache full:https://registry.npmmirror.com/restore-cursor set size:3681 disposed:false
+1328 http fetch GET 200 https://registry.npmmirror.com/ansi-regex 57ms (cache miss)
+1329 silly packumentCache full:https://registry.npmmirror.com/ansi-regex set size:9857 disposed:false
+1330 http fetch GET 200 https://registry.npmmirror.com/defaults 58ms (cache miss)
+1331 silly packumentCache full:https://registry.npmmirror.com/defaults set size:6366 disposed:false
+1332 silly placeDep node_modules/appium buffer@5.7.1 OK for: bl@4.1.0 want: ^5.5.0
+1333 silly placeDep node_modules/appium/node_modules/bl readable-stream@3.6.2 OK for: bl@4.1.0 want: ^3.4.0
+1334 silly fetch manifest base64-js@^1.3.1
+1335 silly packumentCache full:https://registry.npmmirror.com/base64-js cache-miss
+1336 silly fetch manifest ieee754@^1.1.13
+1337 silly packumentCache full:https://registry.npmmirror.com/ieee754 cache-miss
+1338 silly fetch manifest string_decoder@^1.1.1
+1339 silly packumentCache full:https://registry.npmmirror.com/string_decoder cache-hit
+1340 silly fetch manifest util-deprecate@^1.0.1
+1341 silly packumentCache full:https://registry.npmmirror.com/util-deprecate cache-hit
+1342 http fetch GET 200 https://registry.npmmirror.com/ieee754 61ms (cache miss)
+1343 silly packumentCache full:https://registry.npmmirror.com/ieee754 set size:6119 disposed:false
+1344 http fetch GET 200 https://registry.npmmirror.com/base64-js 63ms (cache miss)
+1345 silly packumentCache full:https://registry.npmmirror.com/base64-js set size:11923 disposed:false
+1346 silly placeDep node_modules/appium base64-js@1.5.1 OK for: buffer@5.7.1 want: ^1.3.1
+1347 silly placeDep node_modules/appium ieee754@1.2.1 OK for: buffer@5.7.1 want: ^1.1.13
+1348 silly placeDep node_modules/appium ansi-styles@4.3.0 OK for: chalk@4.1.2 want: ^4.1.0
+1349 silly placeDep node_modules/appium/node_modules/chalk supports-color@7.2.0 OK for: chalk@4.1.2 want: ^7.1.0
+1350 silly fetch manifest color-convert@^2.0.1
+1351 silly packumentCache full:https://registry.npmmirror.com/color-convert cache-miss
+1352 silly fetch manifest has-flag@^4.0.0
+1353 silly packumentCache full:https://registry.npmmirror.com/has-flag cache-miss
+1354 http fetch GET 200 https://registry.npmmirror.com/has-flag 95ms (cache miss)
+1355 silly packumentCache full:https://registry.npmmirror.com/has-flag set size:3321 disposed:false
+1356 http fetch GET 200 https://registry.npmmirror.com/color-convert 105ms (cache miss)
+1357 silly packumentCache full:https://registry.npmmirror.com/color-convert set size:13807 disposed:false
+1358 silly placeDep node_modules/appium color-convert@2.0.1 OK for: ansi-styles@4.3.0 want: ^2.0.1
+1359 silly fetch manifest color-name@~1.1.4
+1360 silly packumentCache full:https://registry.npmmirror.com/color-name cache-miss
+1361 http fetch GET 200 https://registry.npmmirror.com/color-name 50ms (cache miss)
+1362 silly packumentCache full:https://registry.npmmirror.com/color-name set size:5269 disposed:false
+1363 silly placeDep node_modules/appium restore-cursor@3.1.0 OK for: cli-cursor@3.1.0 want: ^3.1.0
+1364 silly fetch manifest onetime@^5.1.0
+1365 silly packumentCache full:https://registry.npmmirror.com/onetime cache-miss
+1366 http fetch GET 200 https://registry.npmmirror.com/onetime 77ms (cache miss)
+1367 silly packumentCache full:https://registry.npmmirror.com/onetime set size:6018 disposed:false
+1368 silly placeDep node_modules/appium color-name@1.1.4 OK for: color-convert@2.0.1 want: ~1.1.4
+1369 silly placeDep node_modules/appium yocto-queue@1.2.2 OK for: p-limit@7.3.0 want: ^1.2.1
+1370 silly placeDep node_modules/appium commander@6.2.1 OK for: package-changed@3.0.0 want: ^6.2.0
+1371 silly placeDep node_modules/appium find-up-simple@1.0.1 OK for: package-directory@8.2.0 want: ^1.0.0
+1372 silly placeDep node_modules/appium @xmldom/xmldom@0.9.10 OK for: plist@4.0.0 want: ^0.9.10
+1373 silly placeDep node_modules/appium xmlbuilder@15.1.1 OK for: plist@4.0.0 want: ^15.1.1
+1374 silly placeDep node_modules/appium forwarded@0.2.0 OK for: proxy-addr@2.0.7 want: 0.2.0
+1375 silly placeDep node_modules/appium ipaddr.js@1.9.1 OK for: proxy-addr@2.0.7 want: 1.9.1
+1376 silly placeDep node_modules/appium side-channel@1.1.1 OK for: qs@6.15.2 want: ^1.1.0
+1377 silly fetch manifest object-inspect@^1.13.4
+1378 silly packumentCache full:https://registry.npmmirror.com/object-inspect cache-miss
+1379 silly fetch manifest side-channel-list@^1.0.1
+1380 silly packumentCache full:https://registry.npmmirror.com/side-channel-list cache-miss
+1381 silly fetch manifest side-channel-map@^1.0.1
+1382 silly packumentCache full:https://registry.npmmirror.com/side-channel-map cache-miss
+1383 silly fetch manifest side-channel-weakmap@^1.0.2
+1384 silly packumentCache full:https://registry.npmmirror.com/side-channel-weakmap cache-miss
+1385 http fetch GET 200 https://registry.npmmirror.com/side-channel-weakmap 46ms (cache revalidated)
+1386 silly packumentCache full:https://registry.npmmirror.com/side-channel-weakmap set size:13016 disposed:false
+1387 http fetch GET 200 https://registry.npmmirror.com/object-inspect 65ms (cache revalidated)
+1388 silly packumentCache full:https://registry.npmmirror.com/object-inspect set size:93930 disposed:false
+1389 http fetch GET 200 https://registry.npmmirror.com/side-channel-list 88ms (cache revalidated)
+1390 silly packumentCache full:https://registry.npmmirror.com/side-channel-list set size:9286 disposed:false
+1391 http fetch GET 200 https://registry.npmmirror.com/side-channel-map 87ms (cache revalidated)
+1392 silly packumentCache full:https://registry.npmmirror.com/side-channel-map set size:9391 disposed:false
+1393 silly placeDep node_modules/appium unpipe@1.0.0 OK for: raw-body@3.0.2 want: ~1.0.0
+1394 silly placeDep node_modules/appium @types/normalize-package-data@2.4.4 OK for: read-pkg@10.1.0 want: ^2.4.4
+1395 silly placeDep node_modules/appium normalize-package-data@8.0.0 OK for: read-pkg@10.1.0 want: ^8.0.0
+1396 silly placeDep node_modules/appium parse-json@8.3.0 OK for: read-pkg@10.1.0 want: ^8.3.0
+1397 silly placeDep node_modules/appium unicorn-magic@0.4.0 OK for: read-pkg@10.1.0 want: ^0.4.0
+1398 silly fetch manifest hosted-git-info@^9.0.0
+1399 silly packumentCache full:https://registry.npmmirror.com/hosted-git-info cache-miss
+1400 silly fetch manifest validate-npm-package-license@^3.0.4
+1401 silly packumentCache full:https://registry.npmmirror.com/validate-npm-package-license cache-miss
+1402 silly fetch manifest @babel/code-frame@^7.26.2
+1403 silly packumentCache full:https://registry.npmmirror.com/@babel%2fcode-frame cache-miss
+1404 silly fetch manifest index-to-position@^1.1.0
+1405 silly packumentCache full:https://registry.npmmirror.com/index-to-position cache-miss
+1406 silly fetch manifest type-fest@^4.39.1
+1407 silly packumentCache full:https://registry.npmmirror.com/type-fest cache-hit
+1408 http fetch GET 200 https://registry.npmmirror.com/index-to-position 57ms (cache miss)
+1409 silly packumentCache full:https://registry.npmmirror.com/index-to-position set size:3338 disposed:false
+1410 http fetch GET 200 https://registry.npmmirror.com/validate-npm-package-license 58ms (cache miss)
+1411 silly packumentCache full:https://registry.npmmirror.com/validate-npm-package-license set size:4319 disposed:false
+1412 http fetch GET 200 https://registry.npmmirror.com/hosted-git-info 66ms (cache miss)
+1413 silly packumentCache full:https://registry.npmmirror.com/hosted-git-info set size:33155 disposed:false
+1414 http fetch GET 200 https://registry.npmmirror.com/@babel%2fcode-frame 82ms (cache miss)
+1415 silly packumentCache full:https://registry.npmmirror.com/@babel%2fcode-frame set size:35665 disposed:false
+1416 silly placeDep node_modules/appium hosted-git-info@9.0.3 OK for: normalize-package-data@8.0.0 want: ^9.0.0
+1417 silly placeDep node_modules/appium validate-npm-package-license@3.0.4 OK for: normalize-package-data@8.0.0 want: ^3.0.4
+1418 silly fetch manifest spdx-correct@^3.0.0
+1419 silly packumentCache full:https://registry.npmmirror.com/spdx-correct cache-miss
+1420 silly fetch manifest spdx-expression-parse@^3.0.0
+1421 silly packumentCache full:https://registry.npmmirror.com/spdx-expression-parse cache-miss
+1422 http fetch GET 200 https://registry.npmmirror.com/spdx-correct 82ms (cache miss)
+1423 silly packumentCache full:https://registry.npmmirror.com/spdx-correct set size:7485 disposed:false
+1424 http fetch GET 200 https://registry.npmmirror.com/spdx-expression-parse 82ms (cache miss)
+1425 silly packumentCache full:https://registry.npmmirror.com/spdx-expression-parse set size:6429 disposed:false
+1426 silly placeDep node_modules/appium @babel/code-frame@7.29.7 OK for: parse-json@8.3.0 want: ^7.26.2
+1427 silly placeDep node_modules/appium index-to-position@1.2.0 OK for: parse-json@8.3.0 want: ^1.1.0
+1428 silly placeDep node_modules/appium/node_modules/parse-json type-fest@4.41.0 OK for: parse-json@8.3.0 want: ^4.39.1
+1429 silly fetch manifest @babel/helper-validator-identifier@^7.29.7
+1430 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-validator-identifier cache-miss
+1431 silly fetch manifest js-tokens@^4.0.0
+1432 silly packumentCache full:https://registry.npmmirror.com/js-tokens cache-miss
+1433 silly fetch manifest picocolors@^1.1.1
+1434 silly packumentCache full:https://registry.npmmirror.com/picocolors cache-miss
+1435 http fetch GET 200 https://registry.npmmirror.com/@babel%2fhelper-validator-identifier 37ms (cache revalidated)
+1436 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-validator-identifier set size:119232 disposed:false
+1437 http fetch GET 200 https://registry.npmmirror.com/picocolors 39ms (cache revalidated)
+1438 silly packumentCache full:https://registry.npmmirror.com/picocolors set size:15692 disposed:false
+1439 http fetch GET 200 https://registry.npmmirror.com/js-tokens 43ms (cache miss)
+1440 silly packumentCache full:https://registry.npmmirror.com/js-tokens set size:9897 disposed:false
+1441 silly placeDep node_modules/appium @babel/helper-validator-identifier@7.29.7 OK for: @babel/code-frame@7.29.7 want: ^7.29.7
+1442 silly placeDep node_modules/appium js-tokens@4.0.0 OK for: @babel/code-frame@7.29.7 want: ^4.0.0
+1443 silly placeDep node_modules/appium picocolors@1.1.1 OK for: @babel/code-frame@7.29.7 want: ^1.1.1
+1444 silly placeDep node_modules/appium abort-controller@3.0.0 OK for: readable-stream@4.7.0 want: ^3.0.0
+1445 silly placeDep node_modules/appium/node_modules/readable-stream buffer@6.0.3 OK for: readable-stream@4.7.0 want: ^6.0.3
+1446 silly placeDep node_modules/appium events@3.3.0 OK for: readable-stream@4.7.0 want: ^3.3.0
+1447 silly placeDep node_modules/appium process@0.11.10 OK for: readable-stream@4.7.0 want: ^0.11.10
+1448 silly placeDep node_modules/appium string_decoder@1.3.0 OK for: readable-stream@4.7.0 want: ^1.3.0
+1449 silly fetch manifest event-target-shim@^5.0.0
+1450 silly packumentCache full:https://registry.npmmirror.com/event-target-shim cache-miss
+1451 silly fetch manifest safe-buffer@~5.2.0
+1452 silly packumentCache full:https://registry.npmmirror.com/safe-buffer cache-hit
+1453 http fetch GET 200 https://registry.npmmirror.com/event-target-shim 55ms (cache miss)
+1454 silly packumentCache full:https://registry.npmmirror.com/event-target-shim set size:13061 disposed:false
+1455 silly placeDep node_modules/appium event-target-shim@5.0.1 OK for: abort-controller@3.0.0 want: ^5.0.0
+1456 silly placeDep node_modules/appium onetime@5.1.2 OK for: restore-cursor@3.1.0 want: ^5.1.0
+1457 silly fetch manifest mimic-fn@^2.1.0
+1458 silly packumentCache full:https://registry.npmmirror.com/mimic-fn cache-miss
+1459 http fetch GET 200 https://registry.npmmirror.com/mimic-fn 56ms (cache miss)
+1460 silly packumentCache full:https://registry.npmmirror.com/mimic-fn set size:4665 disposed:false
+1461 silly placeDep node_modules/appium mimic-fn@2.1.0 OK for: onetime@5.1.2 want: ^2.1.0
+1462 silly placeDep node_modules/appium is-promise@4.0.0 OK for: router@2.2.0 want: ^4.0.0
+1463 silly placeDep node_modules/appium truncate-utf8-bytes@1.0.2 OK for: sanitize-filename@1.6.4 want: ^1.0.0
+1464 silly fetch manifest utf8-byte-length@^1.0.1
+1465 silly packumentCache full:https://registry.npmmirror.com/utf8-byte-length cache-miss
+1466 http fetch GET 200 https://registry.npmmirror.com/utf8-byte-length 104ms (cache miss)
+1467 silly packumentCache full:https://registry.npmmirror.com/utf8-byte-length set size:2932 disposed:false
+1468 silly placeDep node_modules/appium/node_modules/serve-favicon fresh@0.5.2 OK for: serve-favicon@2.5.1 want: ~0.5.2
+1469 silly placeDep node_modules/appium/node_modules/serve-favicon safe-buffer@5.2.1 OK for: serve-favicon@2.5.1 want: ~5.2.1
+1470 silly placeDep node_modules/appium @img/colour@1.1.0 OK for: sharp@0.34.5 want: ^1.0.0
+1471 silly placeDep node_modules/appium @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1472 silly placeDep node_modules/appium @img/sharp-darwin-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1473 silly placeDep node_modules/appium @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1474 silly placeDep node_modules/appium @img/sharp-libvips-darwin-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1475 silly placeDep node_modules/appium @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1476 silly placeDep node_modules/appium @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1477 silly placeDep node_modules/appium @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1478 silly placeDep node_modules/appium @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1479 silly placeDep node_modules/appium @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1480 silly placeDep node_modules/appium @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1481 silly placeDep node_modules/appium @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1482 silly placeDep node_modules/appium @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+1483 silly placeDep node_modules/appium @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1484 silly placeDep node_modules/appium @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1485 silly placeDep node_modules/appium @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1486 silly placeDep node_modules/appium @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1487 silly placeDep node_modules/appium @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1488 silly placeDep node_modules/appium @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1489 silly placeDep node_modules/appium @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1490 silly placeDep node_modules/appium @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1491 silly placeDep node_modules/appium @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1492 silly placeDep node_modules/appium @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1493 silly placeDep node_modules/appium @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1494 silly placeDep node_modules/appium @img/sharp-win32-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+1495 silly placeDep node_modules/appium detect-libc@2.1.2 OK for: sharp@0.34.5 want: ^2.1.2
+1496 silly fetch manifest @emnapi/runtime@^1.7.0
+1497 silly packumentCache full:https://registry.npmmirror.com/@emnapi%2fruntime cache-miss
+1498 http fetch GET 200 https://registry.npmmirror.com/@emnapi%2fruntime 72ms (cache miss)
+1499 silly packumentCache full:https://registry.npmmirror.com/@emnapi%2fruntime set size:28401 disposed:false
+1500 silly placeDep node_modules/appium @emnapi/runtime@1.11.1 OK for: @img/sharp-wasm32@0.34.5 want: ^1.7.0
+1501 silly fetch manifest tslib@^2.4.0
+1502 silly packumentCache full:https://registry.npmmirror.com/tslib cache-miss
+1503 http fetch GET 200 https://registry.npmmirror.com/tslib 56ms (cache miss)
+1504 silly packumentCache full:https://registry.npmmirror.com/tslib set size:33171 disposed:false
+1505 silly placeDep node_modules/appium tslib@2.8.1 OK for: @emnapi/runtime@1.11.1 want: ^2.4.0
+1506 silly placeDep node_modules/appium object-inspect@1.13.4 OK for: side-channel@1.1.1 want: ^1.13.4
+1507 silly placeDep node_modules/appium side-channel-list@1.0.1 OK for: side-channel@1.1.1 want: ^1.0.1
+1508 silly placeDep node_modules/appium side-channel-map@1.0.1 OK for: side-channel@1.1.1 want: ^1.0.1
+1509 silly placeDep node_modules/appium side-channel-weakmap@1.0.2 OK for: side-channel@1.1.1 want: ^1.0.2
+1510 silly fetch manifest call-bound@^1.0.2
+1511 silly packumentCache full:https://registry.npmmirror.com/call-bound cache-miss
+1512 silly fetch manifest call-bound@^1.0.2
+1513 silly packumentCache full:https://registry.npmmirror.com/call-bound cache-miss
+1514 http fetch GET 200 https://registry.npmmirror.com/call-bound 55ms (cache revalidated)
+1515 silly packumentCache full:https://registry.npmmirror.com/call-bound set size:15809 disposed:false
+1516 http fetch GET 200 https://registry.npmmirror.com/call-bound 59ms (cache revalidated)
+1517 silly packumentCache full:https://registry.npmmirror.com/call-bound set size:15809 disposed:false
+1518 silly packumentCache full:https://registry.npmmirror.com/call-bound dispose
+1519 silly placeDep node_modules/appium call-bound@1.0.4 OK for: side-channel-map@1.0.1 want: ^1.0.2
+1520 silly placeDep node_modules/appium handle-thing@2.0.1 OK for: spdy@4.0.2 want: ^2.0.0
+1521 silly placeDep node_modules/appium http-deceiver@1.2.7 OK for: spdy@4.0.2 want: ^1.2.7
+1522 silly placeDep node_modules/appium select-hose@2.0.0 OK for: spdy@4.0.2 want: ^2.0.0
+1523 silly placeDep node_modules/appium spdy-transport@3.0.0 OK for: spdy@4.0.2 want: ^3.0.0
+1524 silly fetch manifest detect-node@^2.0.4
+1525 silly packumentCache full:https://registry.npmmirror.com/detect-node cache-miss
+1526 silly fetch manifest hpack.js@^2.1.6
+1527 silly packumentCache full:https://registry.npmmirror.com/hpack.js cache-miss
+1528 silly fetch manifest obuf@^1.1.2
+1529 silly packumentCache full:https://registry.npmmirror.com/obuf cache-miss
+1530 silly fetch manifest readable-stream@^3.0.6
+1531 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+1532 silly fetch manifest wbuf@^1.7.3
+1533 silly packumentCache full:https://registry.npmmirror.com/wbuf cache-miss
+1534 http fetch GET 200 https://registry.npmmirror.com/wbuf 75ms (cache miss)
+1535 silly packumentCache full:https://registry.npmmirror.com/wbuf set size:4916 disposed:false
+1536 http fetch GET 200 https://registry.npmmirror.com/hpack.js 82ms (cache miss)
+1537 silly packumentCache full:https://registry.npmmirror.com/hpack.js set size:3919 disposed:false
+1538 http fetch GET 200 https://registry.npmmirror.com/obuf 82ms (cache miss)
+1539 silly packumentCache full:https://registry.npmmirror.com/obuf set size:3172 disposed:false
+1540 http fetch GET 200 https://registry.npmmirror.com/detect-node 83ms (cache miss)
+1541 silly packumentCache full:https://registry.npmmirror.com/detect-node set size:2992 disposed:false
+1542 silly placeDep node_modules/appium detect-node@2.1.0 OK for: spdy-transport@3.0.0 want: ^2.0.4
+1543 silly placeDep node_modules/appium hpack.js@2.1.6 OK for: spdy-transport@3.0.0 want: ^2.1.6
+1544 silly placeDep node_modules/appium obuf@1.1.2 OK for: spdy-transport@3.0.0 want: ^1.1.2
+1545 silly placeDep node_modules/appium/node_modules/spdy-transport readable-stream@3.6.2 OK for: spdy-transport@3.0.0 want: ^3.0.6
+1546 silly placeDep node_modules/appium wbuf@1.7.3 OK for: spdy-transport@3.0.0 want: ^1.7.3
+1547 silly fetch manifest obuf@^1.0.0
+1548 silly packumentCache full:https://registry.npmmirror.com/obuf cache-hit
+1549 silly fetch manifest readable-stream@^2.0.1
+1550 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+1551 silly fetch manifest wbuf@^1.1.0
+1552 silly packumentCache full:https://registry.npmmirror.com/wbuf cache-hit
+1553 silly fetch manifest minimalistic-assert@^1.0.0
+1554 silly packumentCache full:https://registry.npmmirror.com/minimalistic-assert cache-miss
+1555 http fetch GET 200 https://registry.npmmirror.com/minimalistic-assert 80ms (cache miss)
+1556 silly packumentCache full:https://registry.npmmirror.com/minimalistic-assert set size:1223 disposed:false
+1557 silly placeDep node_modules/appium/node_modules/hpack.js readable-stream@2.3.8 OK for: hpack.js@2.1.6 want: ^2.0.1
+1558 silly placeDep node_modules/appium duplexer@0.1.2 OK for: stream-combiner@0.2.2 want: ~0.1.1
+1559 silly placeDep node_modules/appium through@2.3.8 OK for: stream-combiner@0.2.2 want: ~2.3.4
+1560 silly placeDep node_modules/appium/node_modules/string_decoder safe-buffer@5.2.1 OK for: string_decoder@1.3.0 want: ~5.2.0
+1561 silly placeDep node_modules/appium ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+1562 silly fetch manifest react-native-b4a@*
+1563 silly packumentCache full:https://registry.npmmirror.com/react-native-b4a cache-miss
+1564 http fetch GET 200 https://registry.npmmirror.com/react-native-b4a 114ms (cache miss)
+1565 silly packumentCache full:https://registry.npmmirror.com/react-native-b4a set size:3022 disposed:false
+1566 silly fetch manifest react@*
+1567 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+1568 http fetch GET 200 https://registry.npmmirror.com/react 791ms (cache miss)
+1569 silly packumentCache full:https://registry.npmmirror.com/react set size:1221640 disposed:false
+1570 silly fetch manifest react-native@*
+1571 silly packumentCache full:https://registry.npmmirror.com/react-native cache-miss
+1572 http fetch GET 200 https://registry.npmmirror.com/react-native 943ms (cache miss)
+1573 silly packumentCache full:https://registry.npmmirror.com/react-native set size:1738338 disposed:false
+1574 silly fetch manifest @react-native/jest-preset@0.86.0
+1575 silly packumentCache full:https://registry.npmmirror.com/@react-native%2fjest-preset cache-miss
+1576 http fetch GET 200 https://registry.npmmirror.com/@react-native%2fjest-preset 55ms (cache miss)
+1577 silly packumentCache full:https://registry.npmmirror.com/@react-native%2fjest-preset set size:35361 disposed:false
+1578 silly fetch manifest @types/react@^19.1.1
+1579 silly packumentCache full:https://registry.npmmirror.com/@types%2freact cache-miss
+1580 http fetch GET 200 https://registry.npmmirror.com/@types%2freact 349ms (cache updated)
+1581 silly packumentCache full:https://registry.npmmirror.com/@types%2freact set size:336826 disposed:false
+1582 silly fetch manifest bare-buffer@*
+1583 silly packumentCache full:https://registry.npmmirror.com/bare-buffer cache-miss
+1584 http fetch GET 200 https://registry.npmmirror.com/bare-buffer 104ms (cache miss)
+1585 silly packumentCache full:https://registry.npmmirror.com/bare-buffer set size:21291 disposed:false
+1586 silly placeDep node_modules/appium b4a@1.8.1 OK for: tar-stream@3.2.0 want: ^1.6.4
+1587 silly placeDep node_modules/appium bare-fs@4.7.2 OK for: tar-stream@3.2.0 want: ^4.5.5
+1588 silly placeDep node_modules/appium fast-fifo@1.3.2 OK for: tar-stream@3.2.0 want: ^1.2.0
+1589 silly placeDep node_modules/appium streamx@2.28.0 OK for: tar-stream@3.2.0 want: ^2.15.0
+1590 silly fetch manifest bare-events@^2.5.4
+1591 silly packumentCache full:https://registry.npmmirror.com/bare-events cache-miss
+1592 silly fetch manifest bare-path@^3.0.0
+1593 silly packumentCache full:https://registry.npmmirror.com/bare-path cache-miss
+1594 silly fetch manifest bare-stream@^2.6.4
+1595 silly packumentCache full:https://registry.npmmirror.com/bare-stream cache-miss
+1596 silly fetch manifest bare-url@^2.2.2
+1597 silly packumentCache full:https://registry.npmmirror.com/bare-url cache-miss
+1598 silly fetch manifest fast-fifo@^1.3.2
+1599 silly packumentCache full:https://registry.npmmirror.com/fast-fifo cache-hit
+1600 silly fetch manifest events-universal@^1.0.0
+1601 silly packumentCache full:https://registry.npmmirror.com/events-universal cache-miss
+1602 silly fetch manifest text-decoder@^1.1.0
+1603 silly packumentCache full:https://registry.npmmirror.com/text-decoder cache-miss
+1604 http fetch GET 200 https://registry.npmmirror.com/events-universal 97ms (cache miss)
+1605 silly packumentCache full:https://registry.npmmirror.com/events-universal set size:1642 disposed:false
+1606 http fetch GET 200 https://registry.npmmirror.com/bare-path 102ms (cache miss)
+1607 silly packumentCache full:https://registry.npmmirror.com/bare-path set size:5387 disposed:false
+1608 http fetch GET 200 https://registry.npmmirror.com/text-decoder 101ms (cache miss)
+1609 silly packumentCache full:https://registry.npmmirror.com/text-decoder set size:5498 disposed:false
+1610 http fetch GET 200 https://registry.npmmirror.com/bare-events 104ms (cache miss)
+1611 silly packumentCache full:https://registry.npmmirror.com/bare-events set size:12150 disposed:false
+1612 http fetch GET 200 https://registry.npmmirror.com/bare-url 103ms (cache miss)
+1613 silly packumentCache full:https://registry.npmmirror.com/bare-url set size:24810 disposed:false
+1614 http fetch GET 200 https://registry.npmmirror.com/bare-stream 154ms (cache miss)
+1615 silly packumentCache full:https://registry.npmmirror.com/bare-stream set size:18685 disposed:false
+1616 silly fetch manifest bare-abort-controller@*
+1617 silly packumentCache full:https://registry.npmmirror.com/bare-abort-controller cache-miss
+1618 http fetch GET 200 https://registry.npmmirror.com/bare-abort-controller 217ms (cache miss)
+1619 silly packumentCache full:https://registry.npmmirror.com/bare-abort-controller set size:3159 disposed:false
+1620 silly placeDep node_modules/appium bare-events@2.9.1 OK for: bare-fs@4.7.2 want: ^2.5.4
+1621 silly placeDep node_modules/appium bare-path@3.0.1 OK for: bare-fs@4.7.2 want: ^3.0.0
+1622 silly placeDep node_modules/appium bare-stream@2.13.3 OK for: bare-fs@4.7.2 want: ^2.6.4
+1623 silly placeDep node_modules/appium bare-url@2.4.5 OK for: bare-fs@4.7.2 want: ^2.2.2
+1624 silly fetch manifest bare-os@^3.0.1
+1625 silly packumentCache full:https://registry.npmmirror.com/bare-os cache-miss
+1626 silly fetch manifest teex@^1.0.1
+1627 silly packumentCache full:https://registry.npmmirror.com/teex cache-miss
+1628 http fetch GET 200 https://registry.npmmirror.com/teex 69ms (cache miss)
+1629 silly packumentCache full:https://registry.npmmirror.com/teex set size:3025 disposed:false
+1630 http fetch GET 200 https://registry.npmmirror.com/bare-os 127ms (cache miss)
+1631 silly packumentCache full:https://registry.npmmirror.com/bare-os set size:21606 disposed:false
+1632 silly placeDep node_modules/appium bare-os@3.9.1 OK for: bare-path@3.0.1 want: ^3.0.1
+1633 silly placeDep node_modules/appium teex@1.0.1 OK for: bare-stream@2.13.3 want: ^1.0.1
+1634 silly placeDep node_modules/appium events-universal@1.0.1 OK for: streamx@2.28.0 want: ^1.0.0
+1635 silly placeDep node_modules/appium text-decoder@1.2.7 OK for: streamx@2.28.0 want: ^1.1.0
+1636 silly placeDep node_modules/appium utf8-byte-length@1.0.5 OK for: truncate-utf8-bytes@1.0.2 want: ^1.0.1
+1637 silly placeDep node_modules/appium tagged-tag@1.0.0 OK for: type-fest@5.6.0 want: ^1.0.0
+1638 silly placeDep node_modules/appium/node_modules/type-is content-type@2.0.0 OK for: type-is@2.1.0 want: ^2.0.0
+1639 silly placeDep node_modules/appium media-typer@1.1.0 OK for: type-is@2.1.0 want: ^1.1.0
+1640 silly placeDep node_modules/appium spdx-correct@3.2.0 OK for: validate-npm-package-license@3.0.4 want: ^3.0.0
+1641 silly placeDep node_modules/appium spdx-expression-parse@3.0.1 OK for: validate-npm-package-license@3.0.4 want: ^3.0.0
+1642 silly fetch manifest spdx-license-ids@^3.0.0
+1643 silly packumentCache full:https://registry.npmmirror.com/spdx-license-ids cache-miss
+1644 silly fetch manifest spdx-exceptions@^2.1.0
+1645 silly packumentCache full:https://registry.npmmirror.com/spdx-exceptions cache-miss
+1646 silly fetch manifest spdx-license-ids@^3.0.0
+1647 silly packumentCache full:https://registry.npmmirror.com/spdx-license-ids cache-miss
+1648 http fetch GET 200 https://registry.npmmirror.com/spdx-exceptions 56ms (cache miss)
+1649 silly packumentCache full:https://registry.npmmirror.com/spdx-exceptions set size:4911 disposed:false
+1650 http fetch GET 200 https://registry.npmmirror.com/spdx-license-ids 57ms (cache miss)
+1651 silly packumentCache full:https://registry.npmmirror.com/spdx-license-ids set size:15363 disposed:false
+1652 http fetch GET 200 https://registry.npmmirror.com/spdx-license-ids 60ms (cache miss)
+1653 silly packumentCache full:https://registry.npmmirror.com/spdx-license-ids set size:15363 disposed:false
+1654 silly packumentCache full:https://registry.npmmirror.com/spdx-license-ids dispose
+1655 silly placeDep node_modules/appium spdx-license-ids@3.0.23 OK for: spdx-correct@3.2.0 want: ^3.0.0
+1656 silly placeDep node_modules/appium spdx-exceptions@2.5.0 OK for: spdx-expression-parse@3.0.1 want: ^2.1.0
+1657 silly placeDep node_modules/appium minimalistic-assert@1.0.1 OK for: wbuf@1.7.3 want: ^1.0.0
+1658 silly placeDep node_modules/appium defaults@1.0.4 OK for: wcwidth@1.0.1 want: ^1.0.3
+1659 silly fetch manifest clone@^1.0.2
+1660 silly packumentCache full:https://registry.npmmirror.com/clone cache-miss
+1661 http fetch GET 200 https://registry.npmmirror.com/clone 48ms (cache miss)
+1662 silly packumentCache full:https://registry.npmmirror.com/clone set size:12703 disposed:false
+1663 silly placeDep node_modules/appium clone@1.0.4 OK for: defaults@1.0.4 want: ^1.0.2
+1664 silly placeDep node_modules/appium isexe@4.0.0 OK for: which@6.0.1 want: ^4.0.0
+1665 silly placeDep node_modules/appium @dabh/diagnostics@2.0.8 OK for: winston@3.19.0 want: ^2.0.8
+1666 silly placeDep node_modules/appium/node_modules/winston is-stream@2.0.1 OK for: winston@3.19.0 want: ^2.0.0
+1667 silly placeDep node_modules/appium logform@2.7.0 OK for: winston@3.19.0 want: ^2.7.0
+1668 silly placeDep node_modules/appium one-time@1.0.0 OK for: winston@3.19.0 want: ^1.0.0
+1669 silly placeDep node_modules/appium/node_modules/winston readable-stream@3.6.2 OK for: winston@3.19.0 want: ^3.4.0
+1670 silly placeDep node_modules/appium safe-stable-stringify@2.5.0 OK for: winston@3.19.0 want: ^2.3.1
+1671 silly placeDep node_modules/appium stack-trace@0.0.10 OK for: winston@3.19.0 want: 0.0.x
+1672 silly placeDep node_modules/appium triple-beam@1.4.1 OK for: winston@3.19.0 want: ^1.3.0
+1673 silly placeDep node_modules/appium winston-transport@4.9.0 OK for: winston@3.19.0 want: ^4.9.0
+1674 silly fetch manifest @so-ric/colorspace@^1.1.6
+1675 silly packumentCache full:https://registry.npmmirror.com/@so-ric%2fcolorspace cache-miss
+1676 silly fetch manifest enabled@2.0.x
+1677 silly packumentCache full:https://registry.npmmirror.com/enabled cache-miss
+1678 silly fetch manifest kuler@^2.0.0
+1679 silly packumentCache full:https://registry.npmmirror.com/kuler cache-miss
+1680 silly fetch manifest @types/triple-beam@^1.3.2
+1681 silly packumentCache full:https://registry.npmmirror.com/@types%2ftriple-beam cache-miss
+1682 silly fetch manifest fecha@^4.2.0
+1683 silly packumentCache full:https://registry.npmmirror.com/fecha cache-miss
+1684 silly fetch manifest fn.name@1.x.x
+1685 silly packumentCache full:https://registry.npmmirror.com/fn.name cache-miss
+1686 silly fetch manifest readable-stream@^3.6.2
+1687 silly packumentCache full:https://registry.npmmirror.com/readable-stream cache-hit
+1688 http fetch GET 200 https://registry.npmmirror.com/fecha 51ms (cache miss)
+1689 silly packumentCache full:https://registry.npmmirror.com/fecha set size:12474 disposed:false
+1690 http fetch GET 200 https://registry.npmmirror.com/@types%2ftriple-beam 53ms (cache miss)
+1691 silly packumentCache full:https://registry.npmmirror.com/@types%2ftriple-beam set size:3199 disposed:false
+1692 http fetch GET 200 https://registry.npmmirror.com/enabled 62ms (cache miss)
+1693 silly packumentCache full:https://registry.npmmirror.com/enabled set size:2559 disposed:false
+1694 http fetch GET 200 https://registry.npmmirror.com/@so-ric%2fcolorspace 64ms (cache miss)
+1695 silly packumentCache full:https://registry.npmmirror.com/@so-ric%2fcolorspace set size:2596 disposed:false
+1696 http fetch GET 200 https://registry.npmmirror.com/kuler 64ms (cache miss)
+1697 silly packumentCache full:https://registry.npmmirror.com/kuler set size:2343 disposed:false
+1698 http fetch GET 200 https://registry.npmmirror.com/fn.name 63ms (cache miss)
+1699 silly packumentCache full:https://registry.npmmirror.com/fn.name set size:2187 disposed:false
+1700 silly placeDep node_modules/appium @so-ric/colorspace@1.1.6 OK for: @dabh/diagnostics@2.0.8 want: ^1.1.6
+1701 silly placeDep node_modules/appium enabled@2.0.0 OK for: @dabh/diagnostics@2.0.8 want: 2.0.x
+1702 silly placeDep node_modules/appium kuler@2.0.0 OK for: @dabh/diagnostics@2.0.8 want: ^2.0.0
+1703 silly fetch manifest color@^5.0.2
+1704 silly packumentCache full:https://registry.npmmirror.com/color cache-miss
+1705 silly fetch manifest text-hex@1.0.x
+1706 silly packumentCache full:https://registry.npmmirror.com/text-hex cache-miss
+1707 http fetch GET 200 https://registry.npmmirror.com/color 49ms (cache miss)
+1708 silly packumentCache full:https://registry.npmmirror.com/color set size:21319 disposed:false
+1709 http fetch GET 200 https://registry.npmmirror.com/text-hex 99ms (cache miss)
+1710 silly packumentCache full:https://registry.npmmirror.com/text-hex set size:1378 disposed:false
+1711 silly placeDep node_modules/appium color@5.0.3 OK for: @so-ric/colorspace@1.1.6 want: ^5.0.2
+1712 silly placeDep node_modules/appium text-hex@1.0.0 OK for: @so-ric/colorspace@1.1.6 want: 1.0.x
+1713 silly fetch manifest color-convert@^3.1.3
+1714 silly packumentCache full:https://registry.npmmirror.com/color-convert cache-hit
+1715 silly fetch manifest color-string@^2.1.3
+1716 silly packumentCache full:https://registry.npmmirror.com/color-string cache-miss
+1717 http fetch GET 200 https://registry.npmmirror.com/color-string 101ms (cache miss)
+1718 silly packumentCache full:https://registry.npmmirror.com/color-string set size:19944 disposed:false
+1719 silly placeDep node_modules/appium/node_modules/color color-convert@3.1.3 OK for: color@5.0.3 want: ^3.1.3
+1720 silly placeDep node_modules/appium color-string@2.1.4 OK for: color@5.0.3 want: ^2.1.3
+1721 silly fetch manifest color-name@^2.0.0
+1722 silly packumentCache full:https://registry.npmmirror.com/color-name cache-hit
+1723 silly fetch manifest color-name@^2.0.0
+1724 silly packumentCache full:https://registry.npmmirror.com/color-name cache-hit
+1725 silly placeDep node_modules/appium/node_modules/color-string color-name@2.1.0 OK for: color-string@2.1.4 want: ^2.0.0
+1726 silly placeDep node_modules/appium @types/triple-beam@1.3.5 OK for: logform@2.7.0 want: ^1.3.2
+1727 silly placeDep node_modules/appium fecha@4.2.3 OK for: logform@2.7.0 want: ^4.2.0
+1728 silly placeDep node_modules/appium fn.name@1.1.0 OK for: one-time@1.0.0 want: 1.x.x
+1729 silly placeDep node_modules/appium/node_modules/winston-transport readable-stream@3.6.2 OK for: winston-transport@4.9.0 want: ^3.6.2
+1730 silly placeDep node_modules/appium cliui@9.0.1 OK for: yargs@18.0.0 want: ^9.0.1
+1731 silly placeDep node_modules/appium escalade@3.2.0 OK for: yargs@18.0.0 want: ^3.1.1
+1732 silly placeDep node_modules/appium get-caller-file@2.0.5 OK for: yargs@18.0.0 want: ^2.0.5
+1733 silly placeDep node_modules/appium string-width@7.2.0 OK for: yargs@18.0.0 want: ^7.2.0
+1734 silly placeDep node_modules/appium y18n@5.0.8 OK for: yargs@18.0.0 want: ^5.0.5
+1735 silly fetch manifest strip-ansi@^7.1.0
+1736 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-hit
+1737 silly fetch manifest wrap-ansi@^9.0.0
+1738 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi cache-miss
+1739 silly fetch manifest emoji-regex@^10.3.0
+1740 silly packumentCache full:https://registry.npmmirror.com/emoji-regex cache-miss
+1741 silly fetch manifest get-east-asian-width@^1.0.0
+1742 silly packumentCache full:https://registry.npmmirror.com/get-east-asian-width cache-miss
+1743 silly fetch manifest strip-ansi@^7.1.0
+1744 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-hit
+1745 http fetch GET 200 https://registry.npmmirror.com/emoji-regex 91ms (cache miss)
+1746 silly packumentCache full:https://registry.npmmirror.com/emoji-regex set size:17651 disposed:false
+1747 http fetch GET 200 https://registry.npmmirror.com/get-east-asian-width 92ms (cache miss)
+1748 silly packumentCache full:https://registry.npmmirror.com/get-east-asian-width set size:4839 disposed:false
+1749 http fetch GET 200 https://registry.npmmirror.com/wrap-ansi 94ms (cache miss)
+1750 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi set size:10443 disposed:false
+1751 silly placeDep node_modules/appium/node_modules/cliui strip-ansi@7.2.0 OK for: cliui@9.0.1 want: ^7.1.0
+1752 silly placeDep node_modules/appium wrap-ansi@9.0.2 OK for: cliui@9.0.1 want: ^9.0.0
+1753 silly fetch manifest ansi-regex@^6.2.2
+1754 silly packumentCache full:https://registry.npmmirror.com/ansi-regex cache-hit
+1755 silly fetch manifest ansi-styles@^6.2.1
+1756 silly packumentCache full:https://registry.npmmirror.com/ansi-styles cache-hit
+1757 silly placeDep node_modules/appium emoji-regex@10.6.0 OK for: string-width@7.2.0 want: ^10.3.0
+1758 silly placeDep node_modules/appium get-east-asian-width@1.6.0 OK for: string-width@7.2.0 want: ^1.0.0
+1759 silly placeDep node_modules/appium/node_modules/string-width strip-ansi@7.2.0 OK for: string-width@7.2.0 want: ^7.1.0
+1760 silly placeDep node_modules/appium/node_modules/wrap-ansi ansi-styles@6.2.3 OK for: wrap-ansi@9.0.2 want: ^6.2.1
+1761 silly placeDep node_modules/appium/node_modules/wrap-ansi strip-ansi@7.2.0 OK for: wrap-ansi@9.0.2 want: ^7.1.0
+1762 silly placeDep node_modules/appium/node_modules/yauzl buffer-crc32@0.2.13 OK for: yauzl@3.3.1 want: ~0.2.3
+1763 silly placeDep node_modules/appium pend@1.2.0 OK for: yauzl@3.3.1 want: ~1.2.0
+1764 silly placeDep node_modules/appium compress-commons@7.0.1 OK for: zip-stream@7.0.5 want: ^7.0.0
+1765 silly fetch manifest crc-32@^1.2.0
+1766 silly packumentCache full:https://registry.npmmirror.com/crc-32 cache-miss
+1767 silly fetch manifest crc32-stream@^7.0.1
+1768 silly packumentCache full:https://registry.npmmirror.com/crc32-stream cache-miss
+1769 http fetch GET 200 https://registry.npmmirror.com/crc-32 75ms (cache miss)
+1770 silly packumentCache full:https://registry.npmmirror.com/crc-32 set size:9385 disposed:false
+1771 http fetch GET 200 https://registry.npmmirror.com/crc32-stream 83ms (cache miss)
+1772 silly packumentCache full:https://registry.npmmirror.com/crc32-stream set size:9085 disposed:false
+1773 silly placeDep node_modules/appium crc-32@1.2.2 OK for: compress-commons@7.0.1 want: ^1.2.0
+1774 silly placeDep node_modules/appium crc32-stream@7.0.1 OK for: compress-commons@7.0.1 want: ^7.0.1
+1775 silly placeDep node_modules/appium util-deprecate@1.0.2 OK for: readable-stream@3.6.2 want: ^1.0.1
+1776 silly placeDep node_modules/appium has-flag@4.0.0 OK for: supports-color@7.2.0 want: ^4.0.0
+1777 silly placeDep node_modules/appium/node_modules/cliui ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+1778 silly placeDep node_modules/appium/node_modules/color color-name@2.1.0 OK for: color-convert@3.1.3 want: ^2.0.0
+1779 silly placeDep node_modules/appium/node_modules/form-data mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+1780 silly placeDep node_modules/appium core-util-is@1.0.3 OK for: readable-stream@1.1.14 want: ~1.0.0
+1781 silly placeDep node_modules/appium isarray@0.0.1 OK for: readable-stream@1.1.14 want: 0.0.1
+1782 silly placeDep node_modules/appium/node_modules/ftp-response-parser string_decoder@0.10.31 OK for: readable-stream@1.1.14 want: ~0.10.x
+1783 silly placeDep node_modules/appium/node_modules/hpack.js isarray@1.0.0 OK for: readable-stream@2.3.8 want: ~1.0.0
+1784 silly placeDep node_modules/appium process-nextick-args@2.0.1 OK for: readable-stream@2.3.8 want: ~2.0.0
+1785 silly placeDep node_modules/appium/node_modules/hpack.js string_decoder@1.1.1 OK for: readable-stream@2.3.8 want: ~1.1.1
+1786 silly placeDep node_modules/appium/node_modules/lazystream isarray@1.0.0 OK for: readable-stream@2.3.8 want: ~1.0.0
+1787 silly placeDep node_modules/appium/node_modules/lazystream string_decoder@1.1.1 OK for: readable-stream@2.3.8 want: ~1.1.1
+1788 silly placeDep node_modules/appium/node_modules/method-override ms@2.0.0 OK for: debug@3.1.0 want: 2.0.0
+1789 silly placeDep node_modules/appium/node_modules/morgan ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+1790 silly placeDep node_modules/appium/node_modules/string-width ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+1791 silly placeDep node_modules/appium/node_modules/wrap-ansi ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+1792 silly reify moves {}
+1793 verbose stack Error: EPERM: operation not permitted, mkdir 'D:\nodejs\node_global\node_modules\appium'
+1793 verbose stack     at async mkdir (node:internal/fs/promises:856:10)
+1793 verbose stack     at async D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:624:20
+1793 verbose stack     at async Promise.allSettled (index 0)
+1793 verbose stack     at async [reifyPackages] (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:325:11)
+1793 verbose stack     at async Arborist.reify (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:142:5)
+1793 verbose stack     at async Install.exec (D:\nodejs\node_modules\npm\lib\commands\install.js:150:5)
+1793 verbose stack     at async Npm.exec (D:\nodejs\node_modules\npm\lib\npm.js:207:9)
+1793 verbose stack     at async module.exports (D:\nodejs\node_modules\npm\lib\cli\entry.js:74:5)
+1794 error code EPERM
+1795 error syscall mkdir
+1796 error path D:\nodejs\node_global\node_modules\appium
+1797 error errno -4048
+1798 error Error: EPERM: operation not permitted, mkdir 'D:\nodejs\node_global\node_modules\appium'
+1798 error     at async mkdir (node:internal/fs/promises:856:10)
+1798 error     at async D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:624:20
+1798 error     at async Promise.allSettled (index 0)
+1798 error     at async [reifyPackages] (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:325:11)
+1798 error     at async Arborist.reify (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:142:5)
+1798 error     at async Install.exec (D:\nodejs\node_modules\npm\lib\commands\install.js:150:5)
+1798 error     at async Npm.exec (D:\nodejs\node_modules\npm\lib\npm.js:207:9)
+1798 error     at async module.exports (D:\nodejs\node_modules\npm\lib\cli\entry.js:74:5) {
+1798 error   errno: -4048,
+1798 error   code: 'EPERM',
+1798 error   syscall: 'mkdir',
+1798 error   path: 'D:\\nodejs\\node_global\\node_modules\\appium'
+1798 error }
+1799 error
+1799 error The operation was rejected by your operating system.
+1799 error It's possible that the file was already in use (by a text editor or antivirus),
+1799 error or that you lack permissions to access it.
+1799 error
+1799 error If you believe this might be a permissions issue, please double-check the
+1799 error permissions of the file and its containing directories, or try running
+1799 error the command again as root/Administrator.
+1800 silly unfinished npm timer reify 1781598315801
+1801 silly unfinished npm timer reify:createSparse 1781598325394
+1802 verbose cwd C:\Users\杨莲馨
+1803 verbose os Windows_NT 10.0.22631
+1804 verbose node v20.20.2
+1805 verbose npm  v10.8.2
+1806 verbose exit -4048
+1807 verbose code -4048
+1808 error A complete log of this run can be found in: D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-16T08_25_15_311Z-debug-0.log

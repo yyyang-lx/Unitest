@@ -1,0 +1,13 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\test_practice\shareProject\ai-photo-booth-kiosk\.npmrc
+5 silly config load:file:C:\Users\杨莲馨\.npmrc
+6 silly config load:file:D:\nodejs\node_global\etc\npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-08T08_38_55_457Z-
+10 verbose logfile D:\python310\unitest\frontend\.npm-cache\_logs\2026-06-08T08_38_55_457Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
